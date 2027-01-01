@@ -3,28 +3,6 @@
   "failed_sources": [],
   "jobs": [
     {
-      "id": "b9e9e0bd040a",
-      "sector": "Public",
-      "company": "Direction Générale de la Sécurité Extérieure (DGSE)",
-      "title": "Chef de projet informatique PAIE confirmé H/F",
-      "contract": "CDI",
-      "location": "Paris (75)",
-      "score": 25,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2167304/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "1488df704f55",
-      "sector": "Public",
-      "company": "GHU Paris Psychiatrie et Neurosciences",
-      "title": "CHEF DE PROJET JUNIOR EN RECHERCHE CLINIQUE OU ASSISTANT CHEF DE PROJET EXPERIMENTE (H/F)",
-      "contract": "Non précisé",
-      "location": "Paris (75)",
-      "score": 25,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2435392/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "5a6c4eff0bc5",
       "sector": "Public",
       "company": "Ministères Économiques et Financiers",
@@ -33,28 +11,6 @@
       "location": "Paris (75)",
       "score": 25,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32703/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "a7fff88825d7",
-      "sector": "Public",
-      "company": "Armée de terre",
-      "title": "ANALYSTE PROGRAMMEUR",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071830/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "76900f1b05db",
-      "sector": "Public",
-      "company": "Armée de terre",
-      "title": "ANALYSTE PROGRAMMEUR",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071827/",
       "source": "Choisir le service public"
     },
     {
@@ -102,39 +58,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "00eee0919fa9",
-      "sector": "Public",
-      "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
-      "title": "INGENIEUR ANALYSTE CYBERSECURITE",
-      "contract": "Non précisé",
-      "location": "Hauts-de-Seine (92)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00071943/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "776d337f9294",
-      "sector": "Public",
-      "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
-      "title": "INGENIEUR ANALYSTE CYBERSECURITE",
-      "contract": "Non précisé",
-      "location": "Hauts-de-Seine (92)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00071934/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "4eaa1a2ae035",
-      "sector": "Public",
-      "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
-      "title": "INGENIEUR ANALYSTE CYBERSECURITE",
-      "contract": "Non précisé",
-      "location": "Hauts-de-Seine (92)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00071946/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "38dac730e6dc",
       "sector": "Public",
       "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
@@ -143,17 +66,6 @@
       "location": "Hauts-de-Seine (92)",
       "score": 20,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00072237/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "946c442184ec",
-      "sector": "Public",
-      "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
-      "title": "INGENIEUR ANALYSTE CYBERSECURITE",
-      "contract": "Non précisé",
-      "location": "Hauts-de-Seine (92)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00072489/",
       "source": "Choisir le service public"
     },
     {
@@ -267,39 +179,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "4e79ce3da81d",
-      "sector": "Public",
-      "company": "Commissariat au Numérique de Défense (CND)",
-      "title": "CHEF DE PROJET SIC",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00072758/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "aa9439c79590",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Chef de projet programmation et partenariats - Maison des Femmes (h/f) - Malakoff",
-      "contract": "Non précisé",
-      "location": "Hauts-de-Seine (92)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261104000171/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "a19722884871",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Chef de Projets Applicatifs - Gestion de la Relation Usager (F/H) - Mairie de MONTIGNY-LE-BRETONNEUX",
-      "contract": "Non précisé",
-      "location": "Yvelines (78)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O078261104001532/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "bf6c21e969b5",
       "sector": "Public",
       "company": "Communes",
@@ -344,17 +223,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "5c75d4f4014f",
-      "sector": "Public",
-      "company": "Conseils départementaux",
-      "title": "Un chef de projets si (bat)  h/f - Département de Seine-Saint-Denis",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000234/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "f864fa93a2fa",
       "sector": "Public",
       "company": "Conseils départementaux",
@@ -363,39 +231,6 @@
       "location": "Essonne (91)",
       "score": 15,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261112000834/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "20063250c946",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projets si applicatifs (h/f) - Syndicat des eaux d'Ile-de-France",
-      "contract": "Non précisé",
-      "location": "Paris (75)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261110001184/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "d35122af68df",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de Projet Renouvellement Urbain Saint-Denis (h/f) - Plaine Commune (T6)",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261113000644/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "cb241c360c6d",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projet renouvellement urbain (h/f) - Paris Terres d'Envol (T7)",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000521/",
       "source": "Choisir le service public"
     },
     {
@@ -410,61 +245,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "b00dc3cf4b96",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projet cohésion sociale (h/f) - Plaine Commune (T6)",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000470/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "42df4c0f3660",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projet stationnement (h/f) - Plaine Commune (T6)",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000239/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "da603dd1a4a7",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projet fonctionnel (h/f) - Syndicat mixte des systèmes d'information",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000891/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "269da0df6b56",
-      "sector": "Public",
-      "company": "Etablissements publics de coopération intercommunale",
-      "title": "Chef de projet politique de la ville (h/f) - Paris Terres d'Envol (T7)",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119000838/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "515543ec0445",
-      "sector": "Public",
-      "company": "GHU Paris Psychiatrie et Neurosciences",
-      "title": "CHEF DE PROJET EN RECHERCHE CLINIQUE – GHU PARIS",
-      "contract": "Non précisé",
-      "location": "Paris (75)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2426133/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "52c08851fb36",
       "sector": "Public",
       "company": "La Direction Générale de la Sécurité Extérieure, DGSE, recrute un chef de projet juridique (H/F).\nLe poste est situé à Paris. La nationalité française est obligatoire.",
@@ -473,28 +253,6 @@
       "location": "Paris (75)",
       "score": 15,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2346284/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "4303f6c74f84",
-      "sector": "Public",
-      "company": "RESAH Réseau des acheteurs hospitaliers",
-      "title": "Chef de projet MOA- CRM et site client (H/F)",
-      "contract": "CDI",
-      "location": "Paris (75)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2446973/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "8e37d9505005",
-      "sector": "Public",
-      "company": "Service de Santé des Armées (SSA)",
-      "title": "CHEF DE PROJET DATA/IA",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00070367/",
       "source": "Choisir le service public"
     },
     {
@@ -517,17 +275,6 @@
       "location": "Val de Marne (94)",
       "score": 15,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072044/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "a9fa9ff513a9",
-      "sector": "Public",
-      "company": "Service des ressources humaines civiles (SRHC)",
-      "title": "CHEF DE PROJET SYSTEME D'INFORMATION POUR L'ACADEMIE DES RESSOURCES HUMAINES  CIVILES",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072599/",
       "source": "Choisir le service public"
     },
     {
@@ -594,17 +341,6 @@
       "location": "Hauts-de-Seine (92)",
       "score": 10,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33351/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "9c0ff33299fd",
-      "sector": "Public",
-      "company": "Agence Régionale de Santé Ile-de-France (ARS Ile-de-France)",
-      "title": "DOS - Chargée/Chargé de mission référent juridique - Professionnels Paramedicaux H/F",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2536/",
       "source": "Choisir le service public"
     },
     {
@@ -707,17 +443,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "b28802aab42b",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Officier d'etat-civil (h/f) - Le Raincy",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106001130/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "5e6b4314e65a",
       "sector": "Public",
       "company": "Communes",
@@ -806,17 +531,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "2e0559384db1",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Officier d'état civil -  agent d'accueil (h/f) - Stains",
-      "contract": "Non précisé",
-      "location": "Seine Saint-Denis (93)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000759/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "369f47dbb5e2",
       "sector": "Public",
       "company": "Communes",
@@ -858,17 +572,6 @@
       "location": "Val de Marne (94)",
       "score": 0,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261119001309/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "970d614dad2b",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Officier d'Etat civil – Affaires Générales H/F - Mairie de la FRETTE-SUR-SEINE",
-      "contract": "Non précisé",
-      "location": "Val d'Oise (95)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O095261120001528/",
       "source": "Choisir le service public"
     },
     {
@@ -1081,28 +784,6 @@
       "source": "Choisir le service public"
     },
     {
-      "id": "63de4a028260",
-      "sector": "Public",
-      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
-      "title": "CHEF/ CHEFFE DE PROJETS « ANIMATION TERRITORIALE » H/F",
-      "contract": "CDD",
-      "location": "Paris (75)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431264/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "a1b835273371",
-      "sector": "Public",
-      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
-      "title": "CHEF/CHEFFE  DE PROJETS « GUICHET FÉDÉRÉ » H/F",
-      "contract": "CDD",
-      "location": "Paris (75)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431288/",
-      "source": "Choisir le service public"
-    },
-    {
       "id": "1467fba2e4f9",
       "sector": "Public",
       "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
@@ -1122,17 +803,6 @@
       "location": "Paris (75)",
       "score": 0,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2440988/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "d69a503a8a80",
-      "sector": "Public",
-      "company": "Direction générale des relations internationales et de la stratégie (DGRIS)",
-      "title": "OFFICIER DE SECURITE DES SYSTEMES D INFORMATION",
-      "contract": "Non précisé",
-      "location": "Paris (75)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_10-00071441/",
       "source": "Choisir le service public"
     },
     {
@@ -1309,17 +979,6 @@
       "location": "Val de Marne (94)",
       "score": 0,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32945/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "e42d5cb96f11",
-      "sector": "Public",
-      "company": "Resah",
-      "title": "Pharmacien(ne) acheteur(se) spécialisé(e) médicaments",
-      "contract": "Non précisé",
-      "location": "Paris (75)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2430583/",
       "source": "Choisir le service public"
     },
     {
