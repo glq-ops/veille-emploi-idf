@@ -1,18 +1,10 @@
 [
   {
-    "type": "rss",
-    "name": "Example RSS Feed",
-    "company": "Source RSS",
-    "sector": "Veille",
-    "contract": "CDI",
-    "url": "https://example.com/jobs.xml"
-  },
-  {
     "type": "greenhouse",
-    "name": "Example Greenhouse Board",
-    "company": "Entreprise Cible",
-    "sector": "Tech / Ops",
+    "name": "Alan",
+    "company": "Alan",
+    "sector": "Santé / Assurance",
     "contract": "CDI",
-    "board": "nom-du-board"
+    "board": "alan"
   }
 ]
