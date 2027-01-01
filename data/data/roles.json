@@ -1,0 +1,95 @@
+{
+  "target_locations": [
+    "Paris",
+    "Île-de-France",
+    "La Défense",
+    "92",
+    "93",
+    "94",
+    "78",
+    "91",
+    "95",
+    "77"
+  ],
+  "contracts": ["CDI", "CDD", "Alternance"],
+  "experience": {
+    "min_years": 1,
+    "max_years": 3,
+    "keywords": [
+      "1-3 ans",
+      "1 à 3 ans",
+      "2 ans",
+      "3 ans",
+      "junior",
+      "confirmé",
+      "analyste",
+      "chargé de",
+      "alternance",
+      "apprentissage"
+    ],
+    "excluded_keywords": [
+      "directeur",
+      "vp",
+      "head of",
+      "senior",
+      "10 ans",
+      "15 ans",
+      "stage"
+    ]
+  },
+  "excluded_keywords": [
+    "quant",
+    "quantitative",
+    "m&a",
+    "mergers",
+    "esn",
+    "ssii"
+  ],
+  "role_families": [
+    {
+      "id": "risk_finance",
+      "label": "Risk, Crédit & Financements",
+      "priority": 1,
+      "keywords": [
+        "credit risk",
+        "risk",
+        "project finance",
+        "financements",
+        "asset finance",
+        "investor relations",
+        "ir",
+        "coverage"
+      ]
+    },
+    {
+      "id": "legal_compliance",
+      "label": "Compliance, Legal & Contrats",
+      "priority": 1,
+      "keywords": [
+        "compliance",
+        "legal",
+        "kyc",
+        "aml",
+        "export control",
+        "régulation",
+        "contract manager",
+        "bid manager"
+      ]
+    },
+    {
+      "id": "public_intel",
+      "label": "Affaires Publiques, Veille & PMO",
+      "priority": 2,
+      "keywords": [
+        "affaires publiques",
+        "public affairs",
+        "relations institutionnelles",
+        "osint",
+        "veille",
+        "géopolitique",
+        "program manager",
+        "chef de projet"
+      ]
+    }
+  ]
+}
