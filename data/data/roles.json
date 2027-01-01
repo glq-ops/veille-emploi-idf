@@ -11,7 +11,11 @@
     "95",
     "77"
   ],
-  "contracts": ["CDI", "CDD", "Alternance"],
+  "contracts": [
+    "CDI",
+    "CDD",
+    "Alternance"
+  ],
   "experience": {
     "min_years": 1,
     "max_years": 3,
@@ -47,48 +51,120 @@
   ],
   "role_families": [
     {
-      "id": "risk_finance",
-      "label": "Risk, Crédit & Financements",
-      "priority": 1,
+      "id": "banque",
+      "label": "Bancaire",
       "keywords": [
-        "credit risk",
+        "coverage",
+        "relationship banking",
+        "relationship manager",
+        "global markets",
+        "sales",
+        "trading",
+        "trader",
         "risk",
-        "project finance",
-        "financements",
-        "asset finance",
-        "investor relations",
-        "ir",
-        "coverage"
-      ]
-    },
-    {
-      "id": "legal_compliance",
-      "label": "Compliance, Legal & Contrats",
-      "priority": 1,
-      "keywords": [
+        "analyste risques",
+        "risques financiers",
+        "risque de crédit",
+        "gestion des risques",
+        "maîtrise des risques",
+        "crédit",
         "compliance",
+        "conformité",
         "legal",
+        "juriste",
+        "juridique",
         "kyc",
         "aml",
-        "export control",
-        "régulation",
-        "contract manager",
-        "bid manager"
+        "lcb ft",
+        "sécurité financière",
+        "analyste crédit",
+        "analyste financier",
+        "relations investisseurs",
+        "investor relations",
+        "financement de projet",
+        "project finance"
       ]
     },
     {
-      "id": "public_intel",
-      "label": "Affaires Publiques, Veille & PMO",
-      "priority": 2,
+      "id": "defense",
+      "label": "Défense, géopolitique et affaires publiques",
       "keywords": [
+        "géopolitique",
+        "osint",
+        "renseignement",
+        "veille stratégique",
+        "intelligence économique",
         "affaires publiques",
         "public affairs",
         "relations institutionnelles",
-        "osint",
-        "veille",
-        "géopolitique",
+        "business developer",
+        "business development",
+        "développement export",
+        "export",
+        "grands comptes",
         "program manager",
-        "chef de projet"
+        "programme manager",
+        "chef de projet",
+        "cheffe de projet",
+        "officier"
+      ]
+    },
+    {
+      "id": "industrie",
+      "label": "Industrie et énergie",
+      "keywords": [
+        "origination",
+        "ppa",
+        "offtake",
+        "commodités",
+        "commodity",
+        "marchés de l'énergie",
+        "contract manager",
+        "claims",
+        "acheteur",
+        "acheteuse",
+        "achats",
+        "supply chain",
+        "expediting",
+        "expediteur",
+        "project control",
+        "cost control",
+        "contrôleur de coûts",
+        "bid manager",
+        "export control"
+      ]
+    },
+    {
+      "id": "transverse",
+      "label": "Analyse et conseil",
+      "keywords": [
+        "business analyst",
+        "business analyste",
+        "analyste",
+        "consultant organisation",
+        "consultante organisation",
+        "consultant en organisation",
+        "consultant en management",
+        "consultant management"
+      ]
+    },
+    {
+      "id": "proches",
+      "label": "Postes proches (ajoutés)",
+      "keywords": [
+        "account manager",
+        "key account",
+        "kam",
+        "responsable de comptes",
+        "chargé d'affaires",
+        "chargée d'affaires",
+        "ingénieur d'affaires",
+        "category manager",
+        "approvisionneur",
+        "approvisionneuse",
+        "commande publique",
+        "marchés publics",
+        "partenariats"
       ]
     }
   ]

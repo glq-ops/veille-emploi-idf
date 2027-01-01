@@ -18,8 +18,6 @@ ROLES_FILE = ROOT / "data" / "data" / "roles.json"
 
 CSP_API = "https://www.data.gouv.fr/api/1/datasets/6322e99e12175f7eb26ff465/"
 IDF_DEPARTMENTS = re.compile(r"\((75|77|78|91|92|93|94|95)\)|\b(75|77|78|91|92|93|94|95)\d{3}\b")
-# Équivalents français des mots-clés de roles.json.
-EXTRA_ROLE_KEYWORDS = ["risques", "juridique", "juriste", "conformité", "crédit", "financement"]
 
 # Mots entiers uniquement : "intern" ne doit pas rejeter "interne" ou "international".
 EXCLUDE_PATTERN = re.compile(
@@ -170,10 +168,10 @@ def fetch_greenhouse_source(source: dict[str, str]) -> list[dict[str, str]]:
 
 def role_pattern() -> re.Pattern:
     families = load_json(ROLES_FILE, {}).get("role_families", [])
-    # "ir" est écarté : dans le public, IR désigne un ingénieur de recherche.
-    words = {k.lower() for f in families for k in f.get("keywords", []) if k.lower() != "ir"}
-    words.update(EXTRA_ROLE_KEYWORDS)
-    return re.compile(r"\b(" + "|".join(re.escape(w) for w in sorted(words)) + r")\b")
+    words = {simplify(k) for f in families for k in f.get("keywords", [])}
+    # Accepte les pluriels simples sur chaque mot ; les accents sont ignorés.
+    parts = [" ".join(re.escape(w.rstrip("s")) + "s?" for w in k.split()) for k in sorted(words) if k]
+    return re.compile(r"\b(" + "|".join(parts) + r")\b")
 
 
 def parse_csp_rows(rows, roles: re.Pattern, today) -> list[dict[str, str]]:
@@ -195,7 +193,7 @@ def parse_csp_rows(rows, roles: re.Pattern, today) -> list[dict[str, str]]:
             continue
         if "expert" in get("Niveau d'expérience min. requis").lower():
             continue
-        if not roles.search(f"{title} {get('Métier')}".lower()):
+        if not roles.search(simplify(title)):
             continue
         nature = get("Nature de contrat").upper()
         if "CDI" in nature:
