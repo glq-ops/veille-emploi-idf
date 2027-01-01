@@ -1,0 +1,34 @@
+name: Refresh IDF Jobs
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # Tous les jours à 08:00 (heure de Paris en hiver)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Collect & filter offers
+        run: python scripts/fetch_jobs.py
+
+      - name: Commit updated jobs.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_jobs.json docs/jobs.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update IDF job offers"
+            git push
+          fi
