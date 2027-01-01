@@ -2,64 +2,1094 @@
   "updated_at": "2027-01-01",
   "jobs": [
     {
-      "id": "sahar-01",
-      "score": 85,
-      "sector": "Défense",
-      "company": "Sahar",
-      "title": "Threat Intelligence Analyst – OSINT/CTI",
-      "contract": "CDI",
-      "location": "Paris 9e (hybride)",
-      "url": "https://fr.indeed.com/q-analyse-g%C3%A9opolitique-l-paris-(75)-emplois.html"
-    },
-    {
-      "id": "egis-01",
-      "score": 75,
-      "sector": "Ingénierie & Infras",
-      "company": "Egis",
-      "title": "Chargé Santé Sécurité et Sûreté Groupe (H/F)",
+      "id": "b9e9e0bd040a",
+      "sector": "Public",
+      "company": "Direction Générale de la Sécurité Extérieure (DGSE)",
+      "title": "Chef de projet informatique PAIE confirmé H/F",
       "contract": "CDI",
       "location": "Paris (75)",
-      "url": "https://fr.indeed.com/q-analyse-g%C3%A9opolitique-l-paris-(75)-emplois.html"
+      "score": 25,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2167304/"
     },
     {
-      "id": "meae-01",
-      "score": 70,
-      "sector": "Public / Défense & Sûreté",
-      "company": "MEAE",
-      "title": "Chargé de mission coopération et communication (F/H)",
+      "id": "1488df704f55",
+      "sector": "Public",
+      "company": "GHU Paris Psychiatrie et Neurosciences",
+      "title": "CHEF DE PROJET JUNIOR EN RECHERCHE CLINIQUE OU ASSISTANT CHEF DE PROJET EXPERIMENTE (H/F)",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 25,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2435392/"
+    },
+    {
+      "id": "5a6c4eff0bc5",
+      "sector": "Public",
+      "company": "Ministères Économiques et Financiers",
+      "title": "Chargé(e) de mission Géopolitique des technologies et souveraineté des infrastructures SEN-SDCEP-036 H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 25,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32703/"
+    },
+    {
+      "id": "c515768eecba",
+      "sector": "Public",
+      "company": "Agence Régionale de Santé Ile-de-France (ARS Ile-de-France)",
+      "title": "DOS - Cheffe/Chef de projet Transports sanitaires H/F",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2533/"
+    },
+    {
+      "id": "3ab7e04eea07",
+      "sector": "Public",
+      "company": "Agence Régionale de Santé Ile-de-France (ARS Ile-de-France)",
+      "title": "Cheffe/Chef de projet – Pilotage de l'enveloppe médico-sociale (personnes âgées) H/F",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2541/"
+    },
+    {
+      "id": "4e79ce3da81d",
+      "sector": "Public",
+      "company": "Commissariat au Numérique de Défense (CND)",
+      "title": "CHEF DE PROJET SIC",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00072758/"
+    },
+    {
+      "id": "aa9439c79590",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Chef de projet programmation et partenariats - Maison des Femmes (h/f) - Malakoff",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261104000171/"
+    },
+    {
+      "id": "bf6c21e969b5",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Chef de projet gouvernance, pilotage et exploitation des données (h/f) - Villejuif",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261106001618/"
+    },
+    {
+      "id": "71bda2230d2c",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef de projet (h/f) - Département des Hauts-de-Seine",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001145/"
+    },
+    {
+      "id": "c4389ee22688",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef de projet maîtrise d'ouvrage (h/f) - Département des Hauts-de-Seine",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001078/"
+    },
+    {
+      "id": "5c75d4f4014f",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Un chef de projets si (bat)  h/f - Département de Seine-Saint-Denis",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000234/"
+    },
+    {
+      "id": "f864fa93a2fa",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef de projet transformation et accompagnement des usages et des pratiques (h/f)",
+      "contract": "Non précisé",
+      "location": "Essonne (91)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261112000834/"
+    },
+    {
+      "id": "20063250c946",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projets si applicatifs (h/f) - Syndicat des eaux d'Ile-de-France",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261110001184/"
+    },
+    {
+      "id": "d35122af68df",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de Projet Renouvellement Urbain Saint-Denis (h/f) - Plaine Commune (T6)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261113000644/"
+    },
+    {
+      "id": "cb241c360c6d",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet renouvellement urbain (h/f) - Paris Terres d'Envol (T7)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000521/"
+    },
+    {
+      "id": "414aa9bea890",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet - logistique et préfiguration du magasin général (h/f) - Plaine Commune (T6)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000199/"
+    },
+    {
+      "id": "b00dc3cf4b96",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet cohésion sociale (h/f) - Plaine Commune (T6)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000470/"
+    },
+    {
+      "id": "42df4c0f3660",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet stationnement (h/f) - Plaine Commune (T6)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000239/"
+    },
+    {
+      "id": "da603dd1a4a7",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet fonctionnel (h/f) - Syndicat mixte des systèmes d'information",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000891/"
+    },
+    {
+      "id": "269da0df6b56",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Chef de projet politique de la ville (h/f) - Paris Terres d'Envol (T7)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119000838/"
+    },
+    {
+      "id": "515543ec0445",
+      "sector": "Public",
+      "company": "GHU Paris Psychiatrie et Neurosciences",
+      "title": "CHEF DE PROJET EN RECHERCHE CLINIQUE – GHU PARIS",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2426133/"
+    },
+    {
+      "id": "52c08851fb36",
+      "sector": "Public",
+      "company": "La Direction Générale de la Sécurité Extérieure, DGSE, recrute un chef de projet juridique (H/F).\nLe poste est situé à Paris. La nationalité française est obligatoire.",
+      "title": "Chef de projet juridique H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2346284/"
+    },
+    {
+      "id": "4303f6c74f84",
+      "sector": "Public",
+      "company": "RESAH Réseau des acheteurs hospitaliers",
+      "title": "Chef de projet MOA- CRM et site client (H/F)",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2446973/"
+    },
+    {
+      "id": "8e37d9505005",
+      "sector": "Public",
+      "company": "Service de Santé des Armées (SSA)",
+      "title": "CHEF DE PROJET DATA/IA",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00070367/"
+    },
+    {
+      "id": "6c20c716e55f",
+      "sector": "Public",
+      "company": "Service des ressources humaines civiles (SRHC)",
+      "title": "CHEF DE PROJET EN CHARGE DU DEPLOIEMENT DE L'ACADEMIE DES RESSOURCES HUMAINES CIVILES",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00071449/"
+    },
+    {
+      "id": "0f5e7a92bcce",
+      "sector": "Public",
+      "company": "Service des ressources humaines civiles (SRHC)",
+      "title": "CHEF DE PROJET COMMUNICATION",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072044/"
+    },
+    {
+      "id": "a9fa9ff513a9",
+      "sector": "Public",
+      "company": "Service des ressources humaines civiles (SRHC)",
+      "title": "CHEF DE PROJET SYSTEME D'INFORMATION POUR L'ACADEMIE DES RESSOURCES HUMAINES  CIVILES",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072599/"
+    },
+    {
+      "id": "b4e600083305",
+      "sector": "Public",
+      "company": "Service du commissariat des armées (SCA)",
+      "title": "CHEF DE PROJET",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00072361/"
+    },
+    {
+      "id": "69d37d3567a5",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "CHEF DE PROJET EN CONDUITE D'OPERATIONS",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072369/"
+    },
+    {
+      "id": "94cdd0bb9d33",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "CHEF DE PROJET",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 15,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072476/"
+    },
+    {
+      "id": "f4eef933b1f3",
+      "sector": "Public",
+      "company": "L'Autorité de sûreté nucléaire et de radioprotection",
+      "title": "Juriste confirmé(e) H/F",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 10,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33351/"
+    },
+    {
+      "id": "5f56c690f4b8",
+      "sector": "Public",
+      "company": "Agence Nationale de Sécurité du Médicament et des Produits de Santé (ANSM)",
+      "title": "Inspecteur Micro-organismes et toxines (H/F)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2458143/"
+    },
+    {
+      "id": "8cad60ddd7af",
+      "sector": "Public",
+      "company": "Agence Nationale de Sécurité du Médicament et des Produits de Santé (ANSM)",
+      "title": "Evaluateur Scientifique Pharmacocinétique Pharmacométrie (F/H)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2461464/"
+    },
+    {
+      "id": "03e438599de9",
+      "sector": "Public",
+      "company": "Agence Nationale de Sécurité du Médicament et des Produits de Santé (ANSM)",
+      "title": "Evaluateur Qualité Pharmaceutique Biologique (F/H)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469521/"
+    },
+    {
+      "id": "033ba46f93b1",
+      "sector": "Public",
+      "company": "Agence Nationale de Sécurité du Médicament et des Produits de Santé (ANSM)",
+      "title": "Evaluateur gestion du signal (F/H)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469538/"
+    },
+    {
+      "id": "9c0ff33299fd",
+      "sector": "Public",
+      "company": "Agence Régionale de Santé Ile-de-France (ARS Ile-de-France)",
+      "title": "DOS - Chargée/Chargé de mission référent juridique - Professionnels Paramedicaux H/F",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2536/"
+    },
+    {
+      "id": "57c3a4b8c3dc",
+      "sector": "Public",
+      "company": "Armée de terre",
+      "title": "Chef de la section achats réactifs",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071145/"
+    },
+    {
+      "id": "34ff7a3a6faa",
+      "sector": "Public",
+      "company": "Armée de terre",
+      "title": "REDACTEUR SYSTEMES D'INFORMATION",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071822/"
+    },
+    {
+      "id": "e05ae859e71b",
+      "sector": "Public",
+      "company": "CENTRE REGIONAL OEUVRES UNIV SCOLAIRES",
+      "title": "Conseiller de prévention H/F",
+      "contract": "CDD",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2434072/"
+    },
+    {
+      "id": "baf44e43b822",
+      "sector": "Public",
+      "company": "Caisse des Dépôts et Consignations (CDC)",
+      "title": "Référent/Référente RGPD à la DRH - F/H",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424877/"
+    },
+    {
+      "id": "a97d2c580bde",
+      "sector": "Public",
+      "company": "Caisse des Dépôts et Consignations (CDC)",
+      "title": "Référent/Référente RGPD à la DRH - F/H",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424875/"
+    },
+    {
+      "id": "a464ccc5426c",
+      "sector": "Public",
+      "company": "Centre Interministériel de Services Informatiques relatifs aux Ressources Humaines (CISIRH)",
+      "title": "CISIRH - Chef(fe) de projet Déploiement ministères SIRH RenoiRH H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33476/"
+    },
+    {
+      "id": "b579c4e80bff",
+      "sector": "Public",
+      "company": "Commissariat au Numérique de Défense (CND)",
+      "title": "Adjoint synthèse LP OMC",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00071412/"
+    },
+    {
+      "id": "3e8d16b81afb",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Juriste (h/f) - Drancy",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000975/"
+    },
+    {
+      "id": "38add4af9a85",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Responsable sécurité des bâtiments municipaux (h/f) - Aubervilliers",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000266/"
+    },
+    {
+      "id": "d9cfdc5b73e4",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Juriste Commande Publique (h/f) - Bagneux",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261105001404/"
+    },
+    {
+      "id": "ee3eaae60cd8",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Technicien référent en vidéoprotection et vidéo-verbalisation (h/f) - Champigny-sur-Marne",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261110000801/"
+    },
+    {
+      "id": "13444f953f8d",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Juriste expert services techniques (h/f) - Asnières-sur-Seine",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261109001340/"
+    },
+    {
+      "id": "794b25b5839a",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "JURISTE MARCHE PUBLICS ET CONCESSIONS (F/H) - Mairie de MONTIGNY-LE-BRETONNEUX",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O078261109001366/"
+    },
+    {
+      "id": "e90eac4ad67a",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Conseiller en Prévention des Risques Professionnels - Mairie de GONESSE",
+      "contract": "Non précisé",
+      "location": "Val d'Oise (95)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O095261110000171/"
+    },
+    {
+      "id": "bddafa9ae2ba",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Conseiller en prévention (h/f) - Colombes",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261118000723/"
+    },
+    {
+      "id": "43c68dab648e",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Chef de service etudes et projets (h/f) - Champigny-sur-Marne",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261118001336/"
+    },
+    {
+      "id": "652dbd227d21",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Agent de Maitrise Restauration et Hygiène (h/f) - Bondy",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000494/"
+    },
+    {
+      "id": "7e41506d88ff",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Gestionnaire des ERP et DECI - VAUX LE PENIL",
+      "contract": "Non précisé",
+      "location": "Seine et Marne (77)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261120000760/"
+    },
+    {
+      "id": "2f270de43c64",
+      "sector": "Public",
+      "company": "Communes",
+      "title": "Juriste contrôle interne, commande publique et finances (h/f) - Sevran",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000133/"
+    },
+    {
+      "id": "862a9f2aaaee",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef du bureau de l'intégration et des applications  (h/f) - Département de Seine-Saint-Denis",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000920/"
+    },
+    {
+      "id": "1c683370a0e2",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Responsable conformite protection des donnees et maitrise des risques (h/f)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000800/"
+    },
+    {
+      "id": "c1e4424fe612",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef de secteur de l'ingénierie des systèmes  biope  (h/f) - Département de Seine-Saint-Denis",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109001141/"
+    },
+    {
+      "id": "5dd0d602480f",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Chef de bureau de l'administration des réseaux et de la sécurité (h/f)",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000885/"
+    },
+    {
+      "id": "111b41686020",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "chef du bureau assistance centralisée (bac) / helpdesk h/f - Département de Seine-Saint-Denis",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261110001359/"
+    },
+    {
+      "id": "6f4cf665bd53",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Adjoint au manager des risques F/H - Département des Hauts-de-Seine",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261116000206/"
+    },
+    {
+      "id": "6b66042f70ed",
+      "sector": "Public",
+      "company": "Conseils départementaux",
+      "title": "Préventeur en risques professionnels (h/f) - Département de Seine-Saint-Denis",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119001568/"
+    },
+    {
+      "id": "b006f2b7c0f2",
+      "sector": "Public",
+      "company": "Crous de Créteil",
+      "title": "Chargé(e) de prévention H/F",
+      "contract": "CDD",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2462642/"
+    },
+    {
+      "id": "66f000d6b836",
+      "sector": "Public",
+      "company": "Direction Générale de la Sécurité Extérieure (DGSE)",
+      "title": "Référent de prévention entrepôts logistiques H/F",
       "contract": "CDD",
       "location": "Paris (75)",
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2496952/"
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2224163/"
     },
     {
-      "id": "vnf-01",
-      "score": 70,
-      "sector": "Transport & Logistique",
-      "company": "Voies Navigables de France (VNF)",
-      "title": "Chargé de mission national Sûreté et Défense (H/F)",
+      "id": "e3cce7faa6e9",
+      "sector": "Public",
+      "company": "Direction Générale de la Sécurité Extérieure (DGSE)",
+      "title": "Gestionnaire spécialisé prévention et infrastructure H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2375705/"
+    },
+    {
+      "id": "42442d18d62e",
+      "sector": "Public",
+      "company": "Direction des affaires juridiques (DAJ)",
+      "title": "EXPERT JURIDIQUE CONTENTIEUX GENERAL",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00071126/"
+    },
+    {
+      "id": "0c1bad7d5f40",
+      "sector": "Public",
+      "company": "Direction des affaires juridiques (DAJ)",
+      "title": "EXPERT JURIDIQUE - CHEF DE LA CELLULE PROTECTION JURIDIQUE",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072627/"
+    },
+    {
+      "id": "e7ef1fec19b7",
+      "sector": "Public",
+      "company": "Direction des affaires juridiques (DAJ)",
+      "title": "EXPERT JURIDIQUE CONTENTIEUX GENERAL",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072176/"
+    },
+    {
+      "id": "857872601cad",
+      "sector": "Public",
+      "company": "Direction des ressources humaines (DRH)",
+      "title": "CHARGE D'ETUDES RELATIONS SOCIALES - DIALOGUE SOCIAL",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_16-00071590/"
+    },
+    {
+      "id": "ff61a868eb74",
+      "sector": "Public",
+      "company": "Direction du renseignement et de la sécurité de la Défense (DRSD)",
+      "title": "HRO : RESPONSABLE FONCTIONNEL SI SOPHIA",
+      "contract": "Non précisé",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00072785/"
+    },
+    {
+      "id": "c74708545f30",
+      "sector": "Public",
+      "company": "Direction du renseignement militaire (DRM)",
+      "title": "Chargé de prévention des risques professionnels",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_17-00072003/"
+    },
+    {
+      "id": "f440984830c7",
+      "sector": "Public",
+      "company": "Direction générale de l'administration pénitentiaire\nService national du renseignement pénitentiaire\nCellule interrégionale du renseignement pénitentiaire (CIRP) de Paris",
+      "title": "Adjoint.e au chef de l'état-major",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2453904/"
+    },
+    {
+      "id": "42590e6f19de",
+      "sector": "Public",
+      "company": "Direction générale de l'armement (DGA)",
+      "title": "ETR DE LA TRANSFORMATION NUMERIQUE DE LA DGA",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071555/"
+    },
+    {
+      "id": "e57b143675e3",
+      "sector": "Public",
+      "company": "Direction générale de l'armement (DGA)",
+      "title": "EXPERT METHODES DE CONDUITE DE PROJET DE SI",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071896/"
+    },
+    {
+      "id": "63de4a028260",
+      "sector": "Public",
+      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
+      "title": "CHEF/ CHEFFE DE PROJETS « ANIMATION TERRITORIALE » H/F",
       "contract": "CDD",
       "location": "Paris (75)",
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2496952/"
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431264/"
     },
     {
-      "id": "total-01",
-      "score": 65,
-      "sector": "Oil & Gas",
-      "company": "TotalEnergies",
-      "title": "Analyste Facturation MassMarket (H/F)",
-      "contract": "CDI",
+      "id": "a1b835273371",
+      "sector": "Public",
+      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
+      "title": "CHEF/CHEFFE  DE PROJETS « GUICHET FÉDÉRÉ » H/F",
+      "contract": "CDD",
       "location": "Paris (75)",
-      "url": "https://fr.indeed.com/q-business-analyst-totalenergies-emplois.html"
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431288/"
     },
     {
-      "id": "ceidf-01",
-      "score": 60,
-      "sector": "Finance",
-      "company": "Caisse d'Épargne Île-de-France",
-      "title": "Chargé d'affaires BDR – Cash Trade International",
-      "contract": "CDI",
+      "id": "1467fba2e4f9",
+      "sector": "Public",
+      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
+      "title": "Chargé.e de mission Pilotage budgétaire et maîtrise des risques pour les crédits de la SS H/F",
+      "contract": "CDD",
       "location": "Paris (75)",
-      "url": "https://juniorjobfinance.com/cdi-cdd"
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2438434/"
+    },
+    {
+      "id": "ead51e310bf0",
+      "sector": "Public",
+      "company": "Direction générale de la recherche, de l'innovation et du numérique en santé",
+      "title": "Chargé.e de mission Pilotage régional et maîtrise des risques H/F",
+      "contract": "CDD",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2440988/"
+    },
+    {
+      "id": "6d40be8774a4",
+      "sector": "Public",
+      "company": "Direction générale des douanes et droits indirects\n\nBureau « Pilotage et coordination » (TECH1)\n\n11 rue des Deux Communes, 93558 MONTREUIL",
+      "title": "DGDDI (DG - TECH1) Rédacteur/rédactrice en charge des moyens de détection et de contrôle à rayons X H/F",
+      "contract": "Non précisé",
+      "location": "Seine Saint-Denis (93)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32768/"
+    },
+    {
+      "id": "ae6511f50d33",
+      "sector": "Public",
+      "company": "Délégation Générale à l'Emploi et à la Formation Professionnelle (DGEFP)",
+      "title": "DGEFP - Chargé de mission juriste (H/F)",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452780/"
+    },
+    {
+      "id": "d5cbf7bcbdb7",
+      "sector": "Public",
+      "company": "Délégation Générale à l'Emploi et à la Formation Professionnelle (DGEFP)",
+      "title": "DGEFP -Adjoint à la cheffe  de la mission droit et financement de la formation (H/F)",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452810/"
+    },
+    {
+      "id": "3e4186d8466b",
+      "sector": "Public",
+      "company": "Délégation Générale à l'Emploi et à la Formation Professionnelle (DGEFP)",
+      "title": "DGEFP - Chargé de mission - Juriste aides d'État/droit européen  (H/F)",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465416/"
+    },
+    {
+      "id": "90edc52f637a",
+      "sector": "Public",
+      "company": "Etablissements publics de coopération intercommunale",
+      "title": "Juriste / Chargé(e) du secrétariat général - COMMUNAUTE D'AGGLOMERATION DU PAYS DE FONTAINEBLEAU",
+      "contract": "Non précisé",
+      "location": "Seine et Marne (77)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261105001009/"
+    },
+    {
+      "id": "624fcacb8555",
+      "sector": "Public",
+      "company": "Etablissements publics locaux",
+      "title": "Chargé de clientèle - Crédit Municipal de Paris",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261105001183/"
+    },
+    {
+      "id": "9a6419bbe35e",
+      "sector": "Public",
+      "company": "Institution Nationale des Invalides",
+      "title": "Assistant qualité et gestion des risques",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_34-00072130/"
+    },
+    {
+      "id": "452a0d0ab2ed",
+      "sector": "Public",
+      "company": "L'Université Paris Dauphine-PSL",
+      "title": "chargé de mission qualité",
+      "contract": "CDD",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469605/"
+    },
+    {
+      "id": "0964ee9fa26b",
+      "sector": "Public",
+      "company": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique",
+      "title": "DGT-SFE-BANCFIN4-CG-Adjoint(e) Relations entre les établissements de crédit et les clientèles H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32787/"
+    },
+    {
+      "id": "3c41ebe47491",
+      "sector": "Public",
+      "company": "Ministères Economiques et Financiers",
+      "title": "Sec Gen : Chargé(e) de suivi des transpositions de textes européens (SHFDS) H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32984/"
+    },
+    {
+      "id": "074569910526",
+      "sector": "Public",
+      "company": "Ministères Économiques et Financiers",
+      "title": "Gestionnaire administrative au sein du Pôle Aménagement commercial SEP-SDCAR-029 H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32841/"
+    },
+    {
+      "id": "f2aa1fa87475",
+      "sector": "Public",
+      "company": "Ministères Économiques et Financiers",
+      "title": "Chargé(e) de mission juridique SG-SDPSP-158 H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32906/"
+    },
+    {
+      "id": "db8540b6681a",
+      "sector": "Public",
+      "company": "Ministères Économiques et Financiers",
+      "title": "Chef(fe) de projet «communications électroniques d'urgence» - SEN-CCED-193 H/F",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32931/"
+    },
+    {
+      "id": "c86df6c2444b",
+      "sector": "Public",
+      "company": "Ministères économiques et financiers",
+      "title": "Sec Gen : Chef.fe de projet innovation, design et facilitation (DSCI) H/F",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32957/"
+    },
+    {
+      "id": "b2f83abe1674",
+      "sector": "Public",
+      "company": "Service de Santé des Armées (SSA)",
+      "title": "CHARGE DE PREVENTION DES RISQUES PROFESSIONNELS 3A/22",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071359/"
+    },
+    {
+      "id": "2d809b5e796e",
+      "sector": "Public",
+      "company": "Service de Santé des Armées (SSA)",
+      "title": "Secrétaire du Département Qualité, Maîtrise des Risques et Environnement",
+      "contract": "Non précisé",
+      "location": "Essonne (91)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071971/"
+    },
+    {
+      "id": "0817e303fd1d",
+      "sector": "Public",
+      "company": "Service de Santé des Armées (SSA)",
+      "title": "CHARGE DE PREVENTION DES RISQUES PROFESSIONNELS 2/21",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00069428/"
+    },
+    {
+      "id": "0a88881e39dd",
+      "sector": "Public",
+      "company": "Service du commissariat des armées (SCA)",
+      "title": "CHARGE ETUDES REGLEMENTATION ACHATS",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071282/"
+    },
+    {
+      "id": "d41d0d4318ac",
+      "sector": "Public",
+      "company": "Service du commissariat des armées (SCA)",
+      "title": "Chargé d’études - conformité et protection des données",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071878/"
+    },
+    {
+      "id": "ea884f31fb99",
+      "sector": "Public",
+      "company": "Service du commissariat des armées (SCA)",
+      "title": "Responsable juridique conformité et protection des données personnelles",
+      "contract": "Non précisé",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071874/"
+    },
+    {
+      "id": "cb8224d917a0",
+      "sector": "Public",
+      "company": "Service historique de la défense (SHD)",
+      "title": "CHARGE MISSION EXPERT AUPRES DU CHEF DU BUREAU DES PUBLICS ET DE LA POLITIQUE CULTURELLE",
+      "contract": "Non précisé",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_25-00072621/"
+    },
+    {
+      "id": "a02918a5f7b0",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "EXPERT TECHNIQUE INCENDIE",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00069923/"
+    },
+    {
+      "id": "39dc4f3ea3f4",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "CHARGE D'ETUDES PROJETS ET DEVELOPPEMENT DES SYSTEMES D'IN",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071705/"
+    },
+    {
+      "id": "fae89f613ad7",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "JURISTE LITIGES PRECONTENTIEUX ACHAT INFRA",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071807/"
+    },
+    {
+      "id": "ec219d6eb6b6",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "EXPERT REFERENT PROCEDURE ENVIRONNEMENTALE",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072235/"
+    },
+    {
+      "id": "d4d3468901b7",
+      "sector": "Public",
+      "company": "Service infrastructure de la défense (SID)",
+      "title": "HCARTEC-GES-FDP-CHARGE DE PREVENTION",
+      "contract": "Non précisé",
+      "location": "Yvelines (78)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071530/"
+    },
+    {
+      "id": "eb560b8628e3",
+      "sector": "Public",
+      "company": "Service national du renseignement pénitentiaire \nCellule interrégionale du renseignement pénitentiaire de Paris",
+      "title": "Chef d'état-major de la CIRP de Paris",
+      "contract": "CDD",
+      "location": "Val de Marne (94)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2419553/"
+    },
+    {
+      "id": "ab5e8240fbb1",
+      "sector": "Public",
+      "company": "Université PSL",
+      "title": "Chef.fe de projet systèmes d'information",
+      "contract": "CDD",
+      "location": "Paris (75)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2416878/"
+    },
+    {
+      "id": "1ab47e918021",
+      "sector": "Public",
+      "company": "Université Paris Nanterre",
+      "title": "Assistant-e juridique Instances (CAC, CFVU), élections (DAJI)",
+      "contract": "CDD",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2459858/"
+    },
+    {
+      "id": "77998b9f7fe9",
+      "sector": "Public",
+      "company": "Université Paris Nanterre",
+      "title": "Assistant-e juridique Instances (CA), arrêtés, élections (F/H)",
+      "contract": "CDD",
+      "location": "Hauts-de-Seine (92)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465233/"
+    },
+    {
+      "id": "afb6af567caa",
+      "sector": "Public",
+      "company": "Université Paris-Saclay",
+      "title": "Chargé de prévention des Risques Psycho-Sociaux H/F",
+      "contract": "CDD",
+      "location": "Essonne (91)",
+      "score": 0,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2471893/"
     }
   ]
 }
