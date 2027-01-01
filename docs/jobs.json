@@ -1,0 +1,65 @@
+{
+  "updated_at": "2027-01-01",
+  "jobs": [
+    {
+      "id": "sahar-01",
+      "score": 85,
+      "sector": "Défense",
+      "company": "Sahar",
+      "title": "Threat Intelligence Analyst – OSINT/CTI",
+      "contract": "CDI",
+      "location": "Paris 9e (hybride)",
+      "url": "https://fr.indeed.com/q-analyse-g%C3%A9opolitique-l-paris-(75)-emplois.html"
+    },
+    {
+      "id": "egis-01",
+      "score": 75,
+      "sector": "Ingénierie & Infras",
+      "company": "Egis",
+      "title": "Chargé Santé Sécurité et Sûreté Groupe (H/F)",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "url": "https://fr.indeed.com/q-analyse-g%C3%A9opolitique-l-paris-(75)-emplois.html"
+    },
+    {
+      "id": "total-01",
+      "score": 65,
+      "sector": "Oil & Gas",
+      "company": "TotalEnergies",
+      "title": "Analyste Facturation MassMarket (H/F)",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "url": "https://fr.indeed.com/q-business-analyst-totalenergies-emplois.html"
+    },
+    {
+      "id": "ceidf-01",
+      "score": 60,
+      "sector": "Finance",
+      "company": "Caisse d'Épargne Île-de-France",
+      "title": "Chargé d'affaires BDR – Cash Trade International",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "url": "https://juniorjobfinance.com/cdi-cdd"
+    },
+    {
+      "id": "meae-01",
+      "score": 70,
+      "sector": "Public / Défense & Sûreté",
+      "company": "MEAE",
+      "title": "Chargé de mission coopération et communication (F/H)",
+      "contract": "CDD",
+      "location": "Paris (75)",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2496952/"
+    },
+    {
+      "id": "vnf-01",
+      "score": 70,
+      "sector": "Transport & Logistique",
+      "company": "Voies Navigables de France (VNF)",
+      "title": "Chargé de mission national Sûreté et Défense (H/F)",
+      "contract": "CDD",
+      "location": "Paris (75)",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2496952/"
+    }
+  ]
+}
