@@ -1,5 +1,10 @@
 [
   {
+    "type": "csp",
+    "name": "Choisir le service public",
+    "enabled": true
+  },
+  {
     "type": "adzuna",
     "name": "Adzuna France IDF",
     "enabled": true,
@@ -10,8 +15,20 @@
     "type": "france_travail",
     "name": "France Travail IDF",
     "enabled": false,
-    "departements": ["75", "92", "93", "94", "77", "78", "91", "95"],
-    "contracts": ["CDI", "CDD", "ALT"]
+    "departements": [
+      "75",
+      "92",
+      "93",
+      "94",
+      "77",
+      "78",
+      "91",
+      "95"
+    ],
+    "contracts": [
+      "CDI",
+      "CDD",
+      "ALT"
+    ]
   }
 ]
-

@@ -64,9 +64,11 @@
 
       const sectors = [...new Set(allJobs.map(j => j.sector).filter(Boolean))].sort();
       const sel = document.getElementById("sector");
-      sel.innerHTML = `<option value="">Tous secteurs</option>` + sectors.map(s => `<option>${s}</option>`).join("");
+      sel.innerHTML = `<option value="">Tous secteurs</option>` + sectors.map(s => `<option>${esc(s)}</option>`).join("");
       render();
     }
+
+    const esc = v => String(v ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
     function render() {
       const q = document.getElementById("search").value.toLowerCase();
@@ -87,19 +89,19 @@
       tbody.innerHTML = filtered.map(j => {
         const st = statuses[j.id] || "À trier";
         return `<tr>
-          <td>${j.score}</td>
-          <td>${j.sector}</td>
-          <td><strong>${j.company}</strong></td>
-          <td>${j.title}</td>
-          <td>${j.contract}</td>
-          <td>${j.location}</td>
+          <td>${esc(j.score)}</td>
+          <td>${esc(j.sector)}</td>
+          <td><strong>${esc(j.company)}</strong></td>
+          <td>${esc(j.title)}</td>
+          <td>${esc(j.contract)}</td>
+          <td>${esc(j.location)}</td>
           <td>
             <select onchange="setStatus('${j.id}', this.value)">
               ${["À trier","Postulé","Entretien","Relance","Refus"].map(o =>
                 `<option ${o===st?"selected":""}>${o}</option>`).join("")}
             </select>
           </td>
-          <td><a href="${j.url}" target="_blank" rel="noopener">Voir</a></td>
+          <td><a href="${esc(j.url)}" target="_blank" rel="noopener">Voir</a></td>
         </tr>`;
       }).join("");
     }

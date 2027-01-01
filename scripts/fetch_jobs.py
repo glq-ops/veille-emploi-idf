@@ -1,4 +1,6 @@
+import csv
 import hashlib
+import io
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -12,6 +14,12 @@ COMPANIES_FILE = ROOT / "data" / "companies.json"
 SOURCES_FILE = ROOT / "data" / "sources.json"
 SEEN_FILE = ROOT / "data" / "seen_jobs.json"
 OUTPUT_FILE = ROOT / "docs" / "jobs.json"
+ROLES_FILE = ROOT / "data" / "data" / "roles.json"
+
+CSP_API = "https://www.data.gouv.fr/api/1/datasets/6322e99e12175f7eb26ff465/"
+IDF_DEPARTMENTS = re.compile(r"\((75|77|78|91|92|93|94|95)\)|\b(75|77|78|91|92|93|94|95)\d{3}\b")
+# Équivalents français des mots-clés de roles.json.
+EXTRA_ROLE_KEYWORDS = ["risques", "juridique", "juriste", "conformité", "crédit", "financement"]
 
 # Mots entiers uniquement : "intern" ne doit pas rejeter "interne" ou "international".
 EXCLUDE_PATTERN = re.compile(
@@ -58,7 +66,7 @@ def is_alternance(title: str, contract: str) -> bool:
 
 def is_idf(location: str) -> bool:
     loc = location.lower()
-    return any(m in loc for m in IDF_MARKERS)
+    return bool(IDF_DEPARTMENTS.search(loc)) or any(m in loc for m in IDF_MARKERS)
 
 
 def xp_matches_1_to_3(text: str) -> bool:
@@ -160,6 +168,75 @@ def fetch_greenhouse_source(source: dict[str, str]) -> list[dict[str, str]]:
     return jobs
 
 
+def role_pattern() -> re.Pattern:
+    families = load_json(ROLES_FILE, {}).get("role_families", [])
+    # "ir" est écarté : dans le public, IR désigne un ingénieur de recherche.
+    words = {k.lower() for f in families for k in f.get("keywords", []) if k.lower() != "ir"}
+    words.update(EXTRA_ROLE_KEYWORDS)
+    return re.compile(r"\b(" + "|".join(re.escape(w) for w in sorted(words)) + r")\b")
+
+
+def parse_csp_rows(rows, roles: re.Pattern, today) -> list[dict[str, str]]:
+    jobs: list[dict[str, str]] = []
+    for row in rows:
+        get = lambda name: (row.get(name) or "").strip()
+        title, reference = get("Intitulé du poste"), get("Référence")
+        location = get("Localisation du poste")
+        if not IDF_DEPARTMENTS.search(location):
+            continue
+        # Offres expirées ou sans date de fin lisible : écartées.
+        try:
+            end = datetime.strptime(get("Date de fin de publication par défaut"), "%d/%m/%Y").date()
+        except ValueError:
+            continue
+        if end < today:
+            continue
+        if "uniquement aux titulaires" in get("Nature de l'emploi").lower():
+            continue
+        if "expert" in get("Niveau d'expérience min. requis").lower():
+            continue
+        if not roles.search(f"{title} {get('Métier')}".lower()):
+            continue
+        nature = get("Nature de contrat").upper()
+        if "CDI" in nature:
+            contract = "CDI"
+        elif "CDD" in nature or get("Durée du contrat"):
+            contract = "CDD"
+        else:
+            contract = "Non précisé"
+        jobs.append({
+            "company": get("Employeur") or get("Organisme de rattachement"),
+            "sector": "Public",
+            "title": title,
+            "contract": contract,
+            "location": location,
+            "summary": "",
+            "url": f"https://choisirleservicepublic.gouv.fr/offre-emploi/{reference}/" if reference else "",
+        })
+    return jobs
+
+
+def fetch_csp_source(source: dict[str, str]) -> list[dict[str, str]]:
+    meta = requests.get(CSP_API, headers=HEADERS, timeout=60)
+    meta.raise_for_status()
+    # Les gros fichiers sont les relevés complets ; on prend le plus récent.
+    files = [r for r in meta.json()["resources"]
+             if r["title"].startswith("offres-datagouv") and (r.get("filesize") or 0) > 50_000_000]
+    latest = max(files, key=lambda r: r["title"])
+    print(f"Fichier Choisir le service public : {latest['title']}")
+    csv.field_size_limit(10_000_000)
+    with requests.get(latest["url"], headers=HEADERS, stream=True, timeout=120) as resp:
+        resp.raise_for_status()
+        resp.raw.decode_content = True
+        resp.raw.auto_close = False
+        text = io.TextIOWrapper(resp.raw, encoding="utf-8-sig", errors="replace", newline="")
+        reader = csv.DictReader(text, delimiter=";")
+        needed = {"Intitulé du poste", "Référence", "Localisation du poste", "Date de fin de publication par défaut"}
+        if not needed <= set(reader.fieldnames or []):
+            raise ValueError("Les colonnes du fichier ont changé")
+        return parse_csp_rows(reader, role_pattern(), datetime.now(timezone.utc).date())
+
+
 def fetch_incoming_jobs() -> list[dict[str, str]]:
     sources = load_json(SOURCES_FILE, [])
     collected: list[dict[str, str]] = []
@@ -171,8 +248,11 @@ def fetch_incoming_jobs() -> list[dict[str, str]]:
                 collected.extend(fetch_rss_source(source))
             elif stype == "greenhouse":
                 collected.extend(fetch_greenhouse_source(source))
+            elif stype == "csp":
+                collected.extend(fetch_csp_source(source))
         except Exception as exc:
-            print(f"[WARN] Source ignorée ({source.get('name', 'unknown')}): {exc}")
+            # Arrêt visible (croix rouge) : la liste en ligne reste inchangée.
+            raise SystemExit(f"[ERREUR] Source en échec ({source.get('name', 'unknown')}): {exc}")
 
     return collected
 
@@ -194,7 +274,7 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
         alternance = is_alternance(title, contract)
         if alternance:
             contract = "alternance"
-        if contract and contract not in ALLOWED_CONTRACTS:
+        if contract and contract not in ALLOWED_CONTRACTS | {"non précisé"}:
             continue
         if location and not is_idf(location):
             continue
@@ -213,7 +293,7 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
             "sector": sector,
             "company": company,
             "title": title,
-            "contract": "Alternance" if alternance else (contract.upper() if contract else "CDI/CDD"),
+            "contract": "Alternance" if alternance else ({"non précisé": "Non précisé"}.get(contract, contract.upper()) if contract else "CDI/CDD"),
             "location": location or "Île-de-France",
             "score": score_job(title, summary),
             "url": url,
@@ -230,10 +310,8 @@ def main() -> None:
     raw_jobs = fetch_incoming_jobs()
     jobs = normalize_and_filter(raw_jobs, companies_index)
 
-    existing = load_json(OUTPUT_FILE, {"updated_at": None, "jobs": []})
-    merged_by_id = {j["id"]: j for j in existing.get("jobs", [])}
-    for j in jobs:
-        merged_by_id[j["id"]] = j
+    # La liste reflète la dernière recherche : les offres expirées disparaissent.
+    merged_by_id = {j["id"]: j for j in jobs}
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
