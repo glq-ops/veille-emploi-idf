@@ -1,5 +1,6 @@
 {
   "updated_at": "2027-01-01",
+  "failed_sources": [],
   "jobs": [
     {
       "id": "b9e9e0bd040a",
@@ -9,7 +10,8 @@
       "contract": "CDI",
       "location": "Paris (75)",
       "score": 25,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2167304/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2167304/",
+      "source": "Choisir le service public"
     },
     {
       "id": "1488df704f55",
@@ -19,7 +21,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 25,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2435392/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2435392/",
+      "source": "Choisir le service public"
     },
     {
       "id": "5a6c4eff0bc5",
@@ -29,7 +32,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 25,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32703/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32703/",
+      "source": "Choisir le service public"
     },
     {
       "id": "c515768eecba",
@@ -39,7 +43,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2533/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2533/",
+      "source": "Choisir le service public"
     },
     {
       "id": "3ab7e04eea07",
@@ -49,7 +54,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2541/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2541/",
+      "source": "Choisir le service public"
     },
     {
       "id": "4e79ce3da81d",
@@ -59,7 +65,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00072758/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00072758/",
+      "source": "Choisir le service public"
     },
     {
       "id": "aa9439c79590",
@@ -69,7 +76,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261104000171/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261104000171/",
+      "source": "Choisir le service public"
     },
     {
       "id": "bf6c21e969b5",
@@ -79,7 +87,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261106001618/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261106001618/",
+      "source": "Choisir le service public"
     },
     {
       "id": "71bda2230d2c",
@@ -89,7 +98,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001145/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001145/",
+      "source": "Choisir le service public"
     },
     {
       "id": "c4389ee22688",
@@ -99,7 +109,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001078/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261106001078/",
+      "source": "Choisir le service public"
     },
     {
       "id": "5c75d4f4014f",
@@ -109,7 +120,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000234/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000234/",
+      "source": "Choisir le service public"
     },
     {
       "id": "f864fa93a2fa",
@@ -119,7 +131,8 @@
       "contract": "Non précisé",
       "location": "Essonne (91)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261112000834/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261112000834/",
+      "source": "Choisir le service public"
     },
     {
       "id": "20063250c946",
@@ -129,7 +142,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261110001184/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261110001184/",
+      "source": "Choisir le service public"
     },
     {
       "id": "d35122af68df",
@@ -139,7 +153,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261113000644/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261113000644/",
+      "source": "Choisir le service public"
     },
     {
       "id": "cb241c360c6d",
@@ -149,7 +164,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000521/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000521/",
+      "source": "Choisir le service public"
     },
     {
       "id": "414aa9bea890",
@@ -159,7 +175,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000199/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000199/",
+      "source": "Choisir le service public"
     },
     {
       "id": "b00dc3cf4b96",
@@ -169,7 +186,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000470/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000470/",
+      "source": "Choisir le service public"
     },
     {
       "id": "42df4c0f3660",
@@ -179,7 +197,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000239/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261118000239/",
+      "source": "Choisir le service public"
     },
     {
       "id": "da603dd1a4a7",
@@ -189,7 +208,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000891/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261106000891/",
+      "source": "Choisir le service public"
     },
     {
       "id": "269da0df6b56",
@@ -199,7 +219,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119000838/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119000838/",
+      "source": "Choisir le service public"
     },
     {
       "id": "515543ec0445",
@@ -209,7 +230,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2426133/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2426133/",
+      "source": "Choisir le service public"
     },
     {
       "id": "52c08851fb36",
@@ -219,7 +241,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2346284/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2346284/",
+      "source": "Choisir le service public"
     },
     {
       "id": "4303f6c74f84",
@@ -229,7 +252,8 @@
       "contract": "CDI",
       "location": "Paris (75)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2446973/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2446973/",
+      "source": "Choisir le service public"
     },
     {
       "id": "8e37d9505005",
@@ -239,7 +263,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00070367/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00070367/",
+      "source": "Choisir le service public"
     },
     {
       "id": "6c20c716e55f",
@@ -249,7 +274,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00071449/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00071449/",
+      "source": "Choisir le service public"
     },
     {
       "id": "0f5e7a92bcce",
@@ -259,7 +285,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072044/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072044/",
+      "source": "Choisir le service public"
     },
     {
       "id": "a9fa9ff513a9",
@@ -269,7 +296,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072599/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_29-00072599/",
+      "source": "Choisir le service public"
     },
     {
       "id": "b4e600083305",
@@ -279,7 +307,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00072361/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00072361/",
+      "source": "Choisir le service public"
     },
     {
       "id": "69d37d3567a5",
@@ -289,7 +318,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072369/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072369/",
+      "source": "Choisir le service public"
     },
     {
       "id": "94cdd0bb9d33",
@@ -299,7 +329,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 15,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072476/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072476/",
+      "source": "Choisir le service public"
     },
     {
       "id": "f4eef933b1f3",
@@ -309,7 +340,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 10,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33351/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33351/",
+      "source": "Choisir le service public"
     },
     {
       "id": "5f56c690f4b8",
@@ -319,7 +351,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2458143/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2458143/",
+      "source": "Choisir le service public"
     },
     {
       "id": "8cad60ddd7af",
@@ -329,7 +362,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2461464/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2461464/",
+      "source": "Choisir le service public"
     },
     {
       "id": "03e438599de9",
@@ -339,7 +373,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469521/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469521/",
+      "source": "Choisir le service public"
     },
     {
       "id": "033ba46f93b1",
@@ -349,7 +384,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469538/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469538/",
+      "source": "Choisir le service public"
     },
     {
       "id": "9c0ff33299fd",
@@ -359,7 +395,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2536/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ARSIF_2026-2536/",
+      "source": "Choisir le service public"
     },
     {
       "id": "57c3a4b8c3dc",
@@ -369,7 +406,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071145/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071145/",
+      "source": "Choisir le service public"
     },
     {
       "id": "34ff7a3a6faa",
@@ -379,7 +417,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071822/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_04-00071822/",
+      "source": "Choisir le service public"
     },
     {
       "id": "e05ae859e71b",
@@ -389,7 +428,8 @@
       "contract": "CDD",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2434072/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2434072/",
+      "source": "Choisir le service public"
     },
     {
       "id": "baf44e43b822",
@@ -399,7 +439,8 @@
       "contract": "CDI",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424877/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424877/",
+      "source": "Choisir le service public"
     },
     {
       "id": "a97d2c580bde",
@@ -409,7 +450,8 @@
       "contract": "CDI",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424875/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2424875/",
+      "source": "Choisir le service public"
     },
     {
       "id": "a464ccc5426c",
@@ -419,7 +461,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33476/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-33476/",
+      "source": "Choisir le service public"
     },
     {
       "id": "b579c4e80bff",
@@ -429,7 +472,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00071412/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_62-00071412/",
+      "source": "Choisir le service public"
     },
     {
       "id": "3e8d16b81afb",
@@ -439,7 +483,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000975/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000975/",
+      "source": "Choisir le service public"
     },
     {
       "id": "38add4af9a85",
@@ -449,7 +494,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000266/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261103000266/",
+      "source": "Choisir le service public"
     },
     {
       "id": "d9cfdc5b73e4",
@@ -459,7 +505,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261105001404/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261105001404/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ee3eaae60cd8",
@@ -469,7 +516,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261110000801/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261110000801/",
+      "source": "Choisir le service public"
     },
     {
       "id": "13444f953f8d",
@@ -479,7 +527,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261109001340/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261109001340/",
+      "source": "Choisir le service public"
     },
     {
       "id": "794b25b5839a",
@@ -489,7 +538,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O078261109001366/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O078261109001366/",
+      "source": "Choisir le service public"
     },
     {
       "id": "e90eac4ad67a",
@@ -499,7 +549,8 @@
       "contract": "Non précisé",
       "location": "Val d'Oise (95)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O095261110000171/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O095261110000171/",
+      "source": "Choisir le service public"
     },
     {
       "id": "bddafa9ae2ba",
@@ -509,7 +560,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261118000723/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261118000723/",
+      "source": "Choisir le service public"
     },
     {
       "id": "43c68dab648e",
@@ -519,7 +571,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261118001336/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261118001336/",
+      "source": "Choisir le service public"
     },
     {
       "id": "652dbd227d21",
@@ -529,7 +582,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000494/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000494/",
+      "source": "Choisir le service public"
     },
     {
       "id": "7e41506d88ff",
@@ -539,7 +593,8 @@
       "contract": "Non précisé",
       "location": "Seine et Marne (77)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261120000760/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261120000760/",
+      "source": "Choisir le service public"
     },
     {
       "id": "2f270de43c64",
@@ -549,7 +604,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000133/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261120000133/",
+      "source": "Choisir le service public"
     },
     {
       "id": "862a9f2aaaee",
@@ -559,7 +615,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000920/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000920/",
+      "source": "Choisir le service public"
     },
     {
       "id": "1c683370a0e2",
@@ -569,7 +626,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000800/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261105000800/",
+      "source": "Choisir le service public"
     },
     {
       "id": "c1e4424fe612",
@@ -579,7 +637,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109001141/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109001141/",
+      "source": "Choisir le service public"
     },
     {
       "id": "5dd0d602480f",
@@ -589,7 +648,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000885/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261109000885/",
+      "source": "Choisir le service public"
     },
     {
       "id": "111b41686020",
@@ -599,7 +659,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261110001359/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261110001359/",
+      "source": "Choisir le service public"
     },
     {
       "id": "6f4cf665bd53",
@@ -609,7 +670,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261116000206/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O092261116000206/",
+      "source": "Choisir le service public"
     },
     {
       "id": "6b66042f70ed",
@@ -619,7 +681,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119001568/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O093261119001568/",
+      "source": "Choisir le service public"
     },
     {
       "id": "b006f2b7c0f2",
@@ -629,7 +692,8 @@
       "contract": "CDD",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2462642/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2462642/",
+      "source": "Choisir le service public"
     },
     {
       "id": "66f000d6b836",
@@ -639,7 +703,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2224163/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2224163/",
+      "source": "Choisir le service public"
     },
     {
       "id": "e3cce7faa6e9",
@@ -649,7 +714,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2375705/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2375705/",
+      "source": "Choisir le service public"
     },
     {
       "id": "42442d18d62e",
@@ -659,7 +725,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00071126/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00071126/",
+      "source": "Choisir le service public"
     },
     {
       "id": "0c1bad7d5f40",
@@ -669,7 +736,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072627/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072627/",
+      "source": "Choisir le service public"
     },
     {
       "id": "e7ef1fec19b7",
@@ -679,7 +747,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072176/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_08-00072176/",
+      "source": "Choisir le service public"
     },
     {
       "id": "857872601cad",
@@ -689,7 +758,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_16-00071590/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_16-00071590/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ff61a868eb74",
@@ -699,7 +769,8 @@
       "contract": "Non précisé",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00072785/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_15-00072785/",
+      "source": "Choisir le service public"
     },
     {
       "id": "c74708545f30",
@@ -709,7 +780,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_17-00072003/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_17-00072003/",
+      "source": "Choisir le service public"
     },
     {
       "id": "f440984830c7",
@@ -719,7 +791,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2453904/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2453904/",
+      "source": "Choisir le service public"
     },
     {
       "id": "42590e6f19de",
@@ -729,7 +802,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071555/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071555/",
+      "source": "Choisir le service public"
     },
     {
       "id": "e57b143675e3",
@@ -739,7 +813,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071896/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_09-00071896/",
+      "source": "Choisir le service public"
     },
     {
       "id": "63de4a028260",
@@ -749,7 +824,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431264/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431264/",
+      "source": "Choisir le service public"
     },
     {
       "id": "a1b835273371",
@@ -759,7 +835,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431288/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2431288/",
+      "source": "Choisir le service public"
     },
     {
       "id": "1467fba2e4f9",
@@ -769,7 +846,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2438434/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2438434/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ead51e310bf0",
@@ -779,7 +857,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2440988/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2440988/",
+      "source": "Choisir le service public"
     },
     {
       "id": "6d40be8774a4",
@@ -789,7 +868,8 @@
       "contract": "Non précisé",
       "location": "Seine Saint-Denis (93)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32768/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32768/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ae6511f50d33",
@@ -799,7 +879,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452780/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452780/",
+      "source": "Choisir le service public"
     },
     {
       "id": "d5cbf7bcbdb7",
@@ -809,7 +890,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452810/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2452810/",
+      "source": "Choisir le service public"
     },
     {
       "id": "3e4186d8466b",
@@ -819,7 +901,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465416/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465416/",
+      "source": "Choisir le service public"
     },
     {
       "id": "90edc52f637a",
@@ -829,7 +912,8 @@
       "contract": "Non précisé",
       "location": "Seine et Marne (77)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261105001009/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O077261105001009/",
+      "source": "Choisir le service public"
     },
     {
       "id": "624fcacb8555",
@@ -839,7 +923,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261105001183/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O075261105001183/",
+      "source": "Choisir le service public"
     },
     {
       "id": "9a6419bbe35e",
@@ -849,7 +934,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_34-00072130/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_34-00072130/",
+      "source": "Choisir le service public"
     },
     {
       "id": "452a0d0ab2ed",
@@ -859,7 +945,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469605/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2469605/",
+      "source": "Choisir le service public"
     },
     {
       "id": "0964ee9fa26b",
@@ -869,7 +956,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32787/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32787/",
+      "source": "Choisir le service public"
     },
     {
       "id": "3c41ebe47491",
@@ -879,7 +967,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32984/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32984/",
+      "source": "Choisir le service public"
     },
     {
       "id": "074569910526",
@@ -889,7 +978,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32841/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32841/",
+      "source": "Choisir le service public"
     },
     {
       "id": "f2aa1fa87475",
@@ -899,7 +989,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32906/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32906/",
+      "source": "Choisir le service public"
     },
     {
       "id": "db8540b6681a",
@@ -909,7 +1000,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32931/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32931/",
+      "source": "Choisir le service public"
     },
     {
       "id": "c86df6c2444b",
@@ -919,7 +1011,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32957/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MEF_2026-32957/",
+      "source": "Choisir le service public"
     },
     {
       "id": "b2f83abe1674",
@@ -929,7 +1022,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071359/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071359/",
+      "source": "Choisir le service public"
     },
     {
       "id": "2d809b5e796e",
@@ -939,7 +1033,8 @@
       "contract": "Non précisé",
       "location": "Essonne (91)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071971/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00071971/",
+      "source": "Choisir le service public"
     },
     {
       "id": "0817e303fd1d",
@@ -949,7 +1044,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00069428/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_30-00069428/",
+      "source": "Choisir le service public"
     },
     {
       "id": "0a88881e39dd",
@@ -959,7 +1055,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071282/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071282/",
+      "source": "Choisir le service public"
     },
     {
       "id": "d41d0d4318ac",
@@ -969,7 +1066,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071878/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071878/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ea884f31fb99",
@@ -979,7 +1077,8 @@
       "contract": "Non précisé",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071874/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_21-00071874/",
+      "source": "Choisir le service public"
     },
     {
       "id": "cb8224d917a0",
@@ -989,7 +1088,8 @@
       "contract": "Non précisé",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_25-00072621/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_25-00072621/",
+      "source": "Choisir le service public"
     },
     {
       "id": "a02918a5f7b0",
@@ -999,7 +1099,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00069923/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00069923/",
+      "source": "Choisir le service public"
     },
     {
       "id": "39dc4f3ea3f4",
@@ -1009,7 +1110,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071705/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071705/",
+      "source": "Choisir le service public"
     },
     {
       "id": "fae89f613ad7",
@@ -1019,7 +1121,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071807/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071807/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ec219d6eb6b6",
@@ -1029,7 +1132,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072235/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00072235/",
+      "source": "Choisir le service public"
     },
     {
       "id": "d4d3468901b7",
@@ -1039,7 +1143,8 @@
       "contract": "Non précisé",
       "location": "Yvelines (78)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071530/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_27-00071530/",
+      "source": "Choisir le service public"
     },
     {
       "id": "eb560b8628e3",
@@ -1049,7 +1154,8 @@
       "contract": "CDD",
       "location": "Val de Marne (94)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2419553/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2419553/",
+      "source": "Choisir le service public"
     },
     {
       "id": "ab5e8240fbb1",
@@ -1059,7 +1165,8 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2416878/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2416878/",
+      "source": "Choisir le service public"
     },
     {
       "id": "1ab47e918021",
@@ -1069,7 +1176,8 @@
       "contract": "CDD",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2459858/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2459858/",
+      "source": "Choisir le service public"
     },
     {
       "id": "77998b9f7fe9",
@@ -1079,7 +1187,8 @@
       "contract": "CDD",
       "location": "Hauts-de-Seine (92)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465233/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2465233/",
+      "source": "Choisir le service public"
     },
     {
       "id": "afb6af567caa",
@@ -1089,7 +1198,8 @@
       "contract": "CDD",
       "location": "Essonne (91)",
       "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2471893/"
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2471893/",
+      "source": "Choisir le service public"
     }
   ]
 }
