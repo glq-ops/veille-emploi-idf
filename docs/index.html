@@ -60,7 +60,8 @@
       const data = await res.json();
       allJobs = data.jobs || [];
       document.getElementById("meta").textContent =
-        `Dernière mise à jour : ${data.updated_at || "—"} · ${allJobs.length} offres`;
+        `Dernière mise à jour : ${data.updated_at || "—"} · ${allJobs.length} offres` +
+        (data.failed_sources?.length ? ` · Source en panne : ${data.failed_sources.join(", ")}` : "");
 
       const sectors = [...new Set(allJobs.map(j => j.sector).filter(Boolean))].sort();
       const sel = document.getElementById("sector");
@@ -101,7 +102,7 @@
                 `<option ${o===st?"selected":""}>${o}</option>`).join("")}
             </select>
           </td>
-          <td><a href="${esc(j.url)}" target="_blank" rel="noopener">Voir</a></td>
+          <td><a href="${/^https:\/\//.test(j.url) ? esc(j.url) : "#"}" target="_blank" rel="noopener">Voir</a></td>
         </tr>`;
       }).join("");
     }
@@ -111,12 +112,19 @@
       localStorage.setItem("job_statuses", JSON.stringify(statuses));
     };
 
+    // Une cellule commençant par = + - @ serait lue comme une formule.
+    function csvCell(v) {
+      let s = String(v ?? "");
+      if (/^\s*[=+\-@]/.test(s)) s = "'" + s;
+      return `"${s.replaceAll('"', '""')}"`;
+    }
+
     document.getElementById("exportBtn").addEventListener("click", () => {
       const header = ["sector","company","title","contract","location","status","url"];
       const lines = [header.join(";")].concat(
         allJobs.map(j => [
           j.sector, j.company, j.title, j.contract, j.location, statuses[j.id] || "À trier", j.url
-        ].map(v => `"${String(v || "").replaceAll('"', '""')}"`).join(";"))
+        ].map(csvCell).join(";"))
       );
       const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
       const a = document.createElement("a");

@@ -3,6 +3,7 @@ import hashlib
 import io
 import json
 import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,7 +13,6 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "data" / "companies.json"
 SOURCES_FILE = ROOT / "data" / "sources.json"
-SEEN_FILE = ROOT / "data" / "seen_jobs.json"
 OUTPUT_FILE = ROOT / "docs" / "jobs.json"
 ROLES_FILE = ROOT / "data" / "data" / "roles.json"
 
@@ -237,28 +237,57 @@ def fetch_csp_source(source: dict[str, str]) -> list[dict[str, str]]:
         return parse_csp_rows(reader, role_pattern(), datetime.now(timezone.utc).date())
 
 
-def fetch_incoming_jobs() -> list[dict[str, str]]:
-    sources = load_json(SOURCES_FILE, [])
+FETCHERS = {"csp": fetch_csp_source, "rss": fetch_rss_source, "greenhouse": fetch_greenhouse_source}
+
+
+def fetch_incoming_jobs() -> tuple[list[dict[str, str]], list[str]]:
     collected: list[dict[str, str]] = []
-
-    for source in sources:
-        stype = (source.get("type") or "").lower()
+    failed: list[str] = []
+    succeeded = 0
+    # L'ordre de sources.json fixe la priorité en cas de doublon.
+    for source in load_json(SOURCES_FILE, []):
+        fetch = FETCHERS.get((source.get("type") or "").lower())
+        if not fetch or not source.get("enabled", True):
+            continue
+        name = source.get("name", "inconnue")
         try:
-            if stype == "rss":
-                collected.extend(fetch_rss_source(source))
-            elif stype == "greenhouse":
-                collected.extend(fetch_greenhouse_source(source))
-            elif stype == "csp":
-                collected.extend(fetch_csp_source(source))
+            jobs = fetch(source)
+            succeeded += 1
         except Exception as exc:
-            # Arrêt visible (croix rouge) : la liste en ligne reste inchangée.
-            raise SystemExit(f"[ERREUR] Source en échec ({source.get('name', 'unknown')}): {exc}")
+            print(f"::warning::Source en échec ({name}): {exc}")
+            failed.append(name)
+            continue
+        for job in jobs:
+            job["source"] = name
+        collected.extend(jobs)
+    if not succeeded:
+        raise SystemExit("[ERREUR] Aucune source n'a répondu : la liste en ligne reste inchangée.")
+    return collected, failed
 
-    return collected
+
+def simplify(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+    text = re.sub(r"\b(h ?/? ?f|f ?/? ?h)\b", " ", text)
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", text).split())
+
+
+def deduplicate(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Retire les liens répétés, et les mêmes annonces vues sur deux sources."""
+    kept: list[dict[str, Any]] = []
+    urls: set[str] = set()
+    first_source: dict[tuple, str] = {}
+    for job in jobs:
+        dept = re.search(r"\b(75|77|78|91|92|93|94|95)(?:\d{3})?\b", job["location"])
+        key = (simplify(job["company"]), simplify(job["title"]), dept.group(1) if dept else "")
+        # Au sein d'une même source, deux références différentes sont conservées.
+        if job["url"] in urls or first_source.setdefault(key, job["source"]) != job["source"]:
+            continue
+        urls.add(job["url"])
+        kept.append(job)
+    return kept
 
 
 def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[str, str]) -> list[dict[str, Any]]:
-    seen = set(load_json(SEEN_FILE, []))
     cleaned: list[dict[str, Any]] = []
 
     for job in raw_jobs:
@@ -269,7 +298,7 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
         summary = job.get("summary", "").strip()
         url = job.get("url", "").strip()
 
-        if not (company and title and url):
+        if not (company and title and url.startswith("https://")):
             continue
         alternance = is_alternance(title, contract)
         if alternance:
@@ -285,7 +314,6 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
             continue
 
         h = make_hash(company, title, url)
-        seen.add(h)
 
         sector = job.get("sector") or companies_index.get(company.lower(), "Autre")
         cleaned.append({
@@ -297,9 +325,9 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
             "location": location or "Île-de-France",
             "score": score_job(title, summary),
             "url": url,
+            "source": job.get("source", ""),
         })
 
-    save_json(SEEN_FILE, sorted(seen))
     return cleaned
 
 
@@ -307,15 +335,16 @@ def main() -> None:
     companies = load_json(COMPANIES_FILE, [])
     companies_index = {c["name"].lower(): c.get("sector", "Autre") for c in companies if "name" in c}
 
-    raw_jobs = fetch_incoming_jobs()
+    raw_jobs, failed = fetch_incoming_jobs()
     jobs = normalize_and_filter(raw_jobs, companies_index)
-
-    # La liste reflète la dernière recherche : les offres expirées disparaissent.
-    merged_by_id = {j["id"]: j for j in jobs}
+    # Une source en panne garde ses offres précédentes.
+    previous = load_json(OUTPUT_FILE, {"jobs": []}).get("jobs", [])
+    jobs += [j for j in previous if j.get("source") in failed]
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-        "jobs": sorted(merged_by_id.values(), key=lambda x: (-x["score"], x["company"])),
+        "failed_sources": failed,
+        "jobs": sorted(deduplicate(jobs), key=lambda x: (-x["score"], x["company"])),
     }
     save_json(OUTPUT_FILE, payload)
     print(f"OK - {len(payload['jobs'])} offres dans {OUTPUT_FILE}")
