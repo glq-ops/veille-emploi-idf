@@ -1,0 +1,164 @@
+import hashlib
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+COMPANIES_FILE = ROOT / "data" / "companies.json"
+SEEN_FILE = ROOT / "data" / "seen_jobs.json"
+OUTPUT_FILE = ROOT / "docs" / "jobs.json"
+
+EXCLUDE_KEYWORDS = [
+    "stage", "stagiaire", "intern", "internship",
+    "alternance", "apprentissage", "apprentice", "vie ",
+    "quant", "quantitative", "hft", "algorithmic",
+    "m&a", "mergers", "fusions-acquisitions",
+    "esn", "ssii", "capgemini", "sopra", "cgi", "alten", "akka", "altran", "wavestone",
+]
+
+ALLOWED_CONTRACTS = {"cdi", "cdd", "contractuel", "titulaire"}
+IDF_MARKERS = (
+    "paris", "île-de-france", "ile-de-france", "idf", "la défense",
+    "nanterre", "boulogne", "levallois", "saint-denis", "issy",
+    "velizy", "vélizy", "rueil", "montrouge", "courbevoie", "créteil", "massy", "saclay"
+)
+
+
+def make_hash(company: str, title: str, url: str) -> str:
+    raw = f"{company.strip().lower()}|{title.strip().lower()}|{url.strip().lower()}"
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def load_json(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_json(path: Path, payload: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def is_excluded(title: str, company: str, summary: str) -> bool:
+    haystack = f"{title} {company} {summary}".lower()
+    return any(kw in haystack for kw in EXCLUDE_KEYWORDS)
+
+
+def is_idf(location: str) -> bool:
+    loc = location.lower()
+    return any(m in loc for m in IDF_MARKERS)
+
+
+def xp_matches_1_to_3(text: str) -> bool:
+    t = text.lower()
+    if any(tag in t for tag in ("senior", "vp", "vice president", "director", "directeur", "head of", "expert 5a")):
+        return False
+    if re.search(r"\b([5-9]|1\d)\s*\+?\s*ans?\b", t):
+        return False
+    return True
+
+
+def score_job(title: str, summary: str) -> int:
+    text = f"{title} {summary}".lower()
+    score = 0
+    for kw, pts in [
+        ("business analyst", 30),
+        ("analyste", 20),
+        ("credit", 20),
+        ("risk", 20),
+        ("compliance", 20),
+        ("kyc", 20),
+        ("aml", 20),
+        ("project finance", 20),
+        ("coverage", 15),
+        ("investor relations", 15),
+        ("public affairs", 15),
+        ("affaires publiques", 15),
+        ("osint", 25),
+        ("géopolitique", 25),
+        ("geopolitics", 25),
+        ("program manager", 20),
+        ("chef de projet", 15),
+        ("1-3", 15),
+        ("1 à 3", 15),
+        ("junior", 10),
+        ("confirmé", 10),
+    ]:
+        if kw in text:
+            score += pts
+    return score
+
+
+def fetch_incoming_jobs() -> list[dict[str, str]]:
+    """Point d'entrée des connecteurs (ATS publics, flux RSS/JSON). Vide par défaut."""
+    return []
+
+
+def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[str, str]) -> list[dict[str, Any]]:
+    seen = set(load_json(SEEN_FILE, []))
+    cleaned: list[dict[str, Any]] = []
+
+    for job in raw_jobs:
+        company = job.get("company", "").strip()
+        title = job.get("title", "").strip()
+        contract = job.get("contract", "").strip().lower()
+        location = job.get("location", "").strip()
+        summary = job.get("summary", "").strip()
+        url = job.get("url", "").strip()
+
+        if not (company and title and url):
+            continue
+        if contract and contract not in ALLOWED_CONTRACTS:
+            continue
+        if location and not is_idf(location):
+            continue
+        if is_excluded(title, company, summary):
+            continue
+        if not xp_matches_1_to_3(f"{title} {summary}"):
+            continue
+
+        h = make_hash(company, title, url)
+        seen.add(h)
+
+        sector = job.get("sector") or companies_index.get(company.lower(), "Autre")
+        cleaned.append({
+            "id": h[:12],
+            "sector": sector,
+            "company": company,
+            "title": title,
+            "contract": contract.upper() if contract else "CDI/CDD",
+            "location": location or "Île-de-France",
+            "score": score_job(title, summary),
+            "url": url,
+        })
+
+    save_json(SEEN_FILE, sorted(seen))
+    return cleaned
+
+
+def main() -> None:
+    companies = load_json(COMPANIES_FILE, [])
+    companies_index = {c["name"].lower(): c.get("sector", "Autre") for c in companies if "name" in c}
+
+    raw_jobs = fetch_incoming_jobs()
+    jobs = normalize_and_filter(raw_jobs, companies_index)
+
+    existing = load_json(OUTPUT_FILE, {"updated_at": None, "jobs": []})
+    merged_by_id = {j["id"]: j for j in existing.get("jobs", [])}
+    for j in jobs:
+        merged_by_id[j["id"]] = j
+
+    payload = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "jobs": sorted(merged_by_id.values(), key=lambda x: (-x["score"], x["company"])),
+    }
+    save_json(OUTPUT_FILE, payload)
+    print(f"OK - {len(payload['jobs'])} offres dans {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+    main()
