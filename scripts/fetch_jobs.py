@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -8,6 +9,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_FILE = ROOT / "data" / "companies.json"
+SOURCES_FILE = ROOT / "data" / "sources.json"
 SEEN_FILE = ROOT / "data" / "seen_jobs.json"
 OUTPUT_FILE = ROOT / "docs" / "jobs.json"
 
@@ -25,6 +27,8 @@ IDF_MARKERS = (
     "nanterre", "boulogne", "levallois", "saint-denis", "issy",
     "velizy", "vélizy", "rueil", "montrouge", "courbevoie", "créteil", "massy", "saclay"
 )
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; veille-emploi-idf/1.0)"}
 
 
 def make_hash(company: str, title: str, url: str) -> str:
@@ -93,9 +97,80 @@ def score_job(title: str, summary: str) -> int:
     return score
 
 
+def fetch_rss_source(source: dict[str, str]) -> list[dict[str, str]]:
+    url = source.get("url", "").strip()
+    if not url or "example.com" in url:
+        return []
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    root = ET.fromstring(resp.content)
+
+    jobs: list[dict[str, str]] = []
+    # Support RSS <item> et Atom <entry>
+    items = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    for item in items:
+        title = (item.findtext("title") or item.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        if not link:
+            link_el = item.find("{http://www.w3.org/2005/Atom}link")
+            if link_el is not None:
+                link = (link_el.attrib.get("href") or "").strip()
+        summary = (
+            item.findtext("description")
+            or item.findtext("{http://www.w3.org/2005/Atom}summary")
+            or ""
+        ).strip()
+        jobs.append({
+            "company": source.get("company") or source.get("name", "RSS"),
+            "sector": source.get("sector", "Autre"),
+            "title": title,
+            "contract": source.get("contract", "CDI"),
+            "location": "Île-de-France",
+            "summary": summary,
+            "url": link,
+        })
+    return jobs
+
+
+def fetch_greenhouse_source(source: dict[str, str]) -> list[dict[str, str]]:
+    board = source.get("board", "").strip()
+    if not board or board == "nom-du-board":
+        return []
+    url = f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs"
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    data = resp.json()
+
+    jobs: list[dict[str, str]] = []
+    for item in data.get("jobs", []):
+        location = (item.get("location") or {}).get("name", "")
+        jobs.append({
+            "company": source.get("company") or source.get("name", board),
+            "sector": source.get("sector", "Autre"),
+            "title": item.get("title", ""),
+            "contract": source.get("contract", "CDI"),
+            "location": location,
+            "summary": "",
+            "url": item.get("absolute_url", ""),
+        })
+    return jobs
+
+
 def fetch_incoming_jobs() -> list[dict[str, str]]:
-    """Point d'entrée des connecteurs (ATS publics, flux RSS/JSON). Vide par défaut."""
-    return []
+    sources = load_json(SOURCES_FILE, [])
+    collected: list[dict[str, str]] = []
+
+    for source in sources:
+        stype = (source.get("type") or "").lower()
+        try:
+            if stype == "rss":
+                collected.extend(fetch_rss_source(source))
+            elif stype == "greenhouse":
+                collected.extend(fetch_greenhouse_source(source))
+        except Exception as exc:
+            print(f"[WARN] Source ignorée ({source.get('name', 'unknown')}): {exc}")
+
+    return collected
 
 
 def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[str, str]) -> list[dict[str, Any]]:
