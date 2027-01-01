@@ -22,26 +22,6 @@
       "url": "https://fr.indeed.com/q-analyse-g%C3%A9opolitique-l-paris-(75)-emplois.html"
     },
     {
-      "id": "total-01",
-      "score": 65,
-      "sector": "Oil & Gas",
-      "company": "TotalEnergies",
-      "title": "Analyste Facturation MassMarket (H/F)",
-      "contract": "CDI",
-      "location": "Paris (75)",
-      "url": "https://fr.indeed.com/q-business-analyst-totalenergies-emplois.html"
-    },
-    {
-      "id": "ceidf-01",
-      "score": 60,
-      "sector": "Finance",
-      "company": "Caisse d'Épargne Île-de-France",
-      "title": "Chargé d'affaires BDR – Cash Trade International",
-      "contract": "CDI",
-      "location": "Paris (75)",
-      "url": "https://juniorjobfinance.com/cdi-cdd"
-    },
-    {
       "id": "meae-01",
       "score": 70,
       "sector": "Public / Défense & Sûreté",
@@ -60,6 +40,26 @@
       "contract": "CDD",
       "location": "Paris (75)",
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2496952/"
+    },
+    {
+      "id": "total-01",
+      "score": 65,
+      "sector": "Oil & Gas",
+      "company": "TotalEnergies",
+      "title": "Analyste Facturation MassMarket (H/F)",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "url": "https://fr.indeed.com/q-business-analyst-totalenergies-emplois.html"
+    },
+    {
+      "id": "ceidf-01",
+      "score": 60,
+      "sector": "Finance",
+      "company": "Caisse d'Épargne Île-de-France",
+      "title": "Chargé d'affaires BDR – Cash Trade International",
+      "contract": "CDI",
+      "location": "Paris (75)",
+      "url": "https://juniorjobfinance.com/cdi-cdd"
     }
   ]
 }
