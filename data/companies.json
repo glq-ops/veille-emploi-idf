@@ -1,0 +1,8 @@
+[
+  { "name": "Sahar", "sector": "Défense" },
+  { "name": "Egis", "sector": "Ingénierie & Infras" },
+  { "name": "TotalEnergies", "sector": "Oil & Gas" },
+  { "name": "Caisse d'Épargne Île-de-France", "sector": "Finance" },
+  { "name": "MEAE", "sector": "Public / Défense & Sûreté" },
+  { "name": "Voies Navigables de France", "sector": "Transport & Logistique" }
+]
