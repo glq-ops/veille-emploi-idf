@@ -70,9 +70,6 @@
         "crédit",
         "compliance",
         "conformité",
-        "legal",
-        "juriste",
-        "juridique",
         "kyc",
         "aml",
         "lcb ft",
@@ -82,7 +79,10 @@
         "relations investisseurs",
         "investor relations",
         "financement de projet",
-        "project finance"
+        "project finance",
+        "anti blanchiment",
+        "connaissance client",
+        "due diligence"
       ]
     },
     {
@@ -194,6 +194,10 @@
     "stationnement",
     "maison des femmes",
     "guichet",
-    "animation territoriale"
+    "animation territoriale",
+    "juriste",
+    "juristes",
+    "juridique",
+    "juridiques"
   ]
 }
