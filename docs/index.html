@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Veille Emploi IDF — CDI/CDD (1–3 ans)</title>
+  <title>Veille Emploi IDF — CDI, CDD, Alternance (1–3 ans)</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #0f172a; color: #e2e8f0; }
     .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
@@ -14,22 +14,24 @@
     th, td { padding: 10px 12px; border-bottom: 1px solid #334155; text-align: left; font-size: 14px; }
     th { background: #0b1220; position: sticky; top: 0; }
     a { color: #60a5fa; text-decoration: none; }
+    a.btn { padding: 8px 12px; border-radius: 8px; background: #2563eb; color: #f8fafc; font-weight: 600; font-size: 14px; }
     .meta { color: #94a3b8; font-size: 13px; margin-bottom: 12px; }
   </style>
 </head>
 <body>
-  <h1>Radar Offres IDF — CDI / CDD (1–3 ans)</h1>
+  <h1>Radar Offres IDF — CDI / CDD / Alternance (1–3 ans)</h1>
   <div class="meta" id="meta">Chargement…</div>
 
   <div class="toolbar">
     <input id="search" type="search" placeholder="Recherche (entreprise, poste, mot-clé)..." />
     <select id="sector"><option value="">Tous secteurs</option></select>
     <select id="contract">
-      <option value="">CDI & CDD</option>
+      <option value="">Tous contrats</option>
       <option value="CDI">CDI</option>
       <option value="CDD">CDD</option>
+      <option value="Alternance">Alternance</option>
     </select>
-    <button id="refreshBtn" type="button">Rafraîchir maintenant</button>
+    <a class="btn" href="https://github.com/glq-ops/veille-emploi-idf/actions/workflows/refresh-jobs.yml" target="_blank" rel="noopener">Rafraîchir sur GitHub</a>
     <button id="exportBtn" type="button" class="secondary">Export CSV</button>
   </div>
 
@@ -50,10 +52,6 @@
   </table>
 
   <script>
-    const GITHUB_OWNER = "glq-ops";
-    const GITHUB_REPO  = "veille-emploi-idf";
-    const WORKFLOW_FILE = "refresh-jobs.yml";
-
     let allJobs = [];
     const statuses = JSON.parse(localStorage.getItem("job_statuses") || "{}");
 
@@ -110,25 +108,6 @@
       statuses[id] = val;
       localStorage.setItem("job_statuses", JSON.stringify(statuses));
     };
-
-    document.getElementById("refreshBtn").addEventListener("click", async () => {
-      const token = prompt("Token GitHub (scope Actions:write, gardé uniquement en session) :");
-      if (!token) return;
-      const r = await fetch(
-        `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/actions/workflows/${WORKFLOW_FILE}/dispatches`,
-        {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${token}`,
-            Accept: "application/vnd.github+json"
-          },
-          body: JSON.stringify({ ref: "main" })
-        }
-      );
-      alert(r.status === 204
-        ? "Mise à jour lancée (~1-2 min). Rechargez dans un instant."
-        : `Erreur API (${r.status}). Vérifiez le token et les permissions.`);
-    });
 
     document.getElementById("exportBtn").addEventListener("click", () => {
       const header = ["sector","company","title","contract","location","status","url"];

@@ -55,7 +55,7 @@
   { "name": "Air Liquide", "sector": "Énergie", "subsector": "Gaz Industriels", "location": "Paris 7e", "watch_mode": "manual" },
   { "name": "Siemens", "sector": "Énergie", "subsector": "Énergie", "location": "IDF", "watch_mode": "manual" },
   { "name": "Holcim (ex-LafargeHolcim)", "sector": "Ingénierie & Infrastructures", "subsector": "Matériaux & Ciment", "location": "IDF / International", "watch_mode": "manual" },
-  { "name": "Saint-Gobain", "sector": "Ingénierie & Infrastructures", "subsector": "Équipementier Industriel", "location": "La Défense (92)", "watch_mode": "manual" }
+  { "name": "Saint-Gobain", "sector": "Ingénierie & Infrastructures", "subsector": "Équipementier Industriel", "location": "La Défense (92)", "watch_mode": "manual" },
 
   { "name": "Thales", "sector": "Défense", "subsector": "Maître d'œuvre", "location": "La Défense (92) / Vélizy", "watch_mode": "manual" },
   { "name": "Safran", "sector": "Défense", "subsector": "Maître d'œuvre", "location": "Paris 15e", "watch_mode": "manual" },

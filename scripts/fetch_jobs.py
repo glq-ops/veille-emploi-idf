@@ -13,15 +13,16 @@ SOURCES_FILE = ROOT / "data" / "sources.json"
 SEEN_FILE = ROOT / "data" / "seen_jobs.json"
 OUTPUT_FILE = ROOT / "docs" / "jobs.json"
 
-EXCLUDE_KEYWORDS = [
-    "stage", "stagiaire", "intern", "internship",
-    "alternance", "apprentissage", "apprentice", "vie ",
-    "quant", "quantitative", "hft", "algorithmic",
-    "m&a", "mergers", "fusions-acquisitions",
-    "esn", "ssii", "capgemini", "sopra", "cgi", "alten", "akka", "altran", "wavestone",
-]
+# Mots entiers uniquement : "intern" ne doit pas rejeter "interne" ou "international".
+EXCLUDE_PATTERN = re.compile(
+    r"\b(stages?|stagiaires?|interns?|internships?|vie(?=\s*[-–:(])|v\.i\.e|volontariat international|"
+    r"quant|quantitative|hft|algorithmic|m&a|mergers|fusions-acquisitions|"
+    r"esn|ssii|capgemini|sopra|cgi|alten|akka|altran|wavestone)\b"
+)
+ALTERNANCE_PATTERN = re.compile(r"\b(alternance|alternante?s?|apprentissage|apprentie?s?|apprentice(ship)?)\b")
+SENIOR_PATTERN = re.compile(r"\b(senior|vp|vice president|director|directeur|directrice|head of|expert 5a)\b")
 
-ALLOWED_CONTRACTS = {"cdi", "cdd", "contractuel", "titulaire"}
+ALLOWED_CONTRACTS = {"cdi", "cdd", "alternance", "apprentissage", "contractuel", "titulaire"}
 IDF_MARKERS = (
     "paris", "île-de-france", "ile-de-france", "idf", "la défense",
     "nanterre", "boulogne", "levallois", "saint-denis", "issy",
@@ -48,8 +49,11 @@ def save_json(path: Path, payload: Any) -> None:
 
 
 def is_excluded(title: str, company: str, summary: str) -> bool:
-    haystack = f"{title} {company} {summary}".lower()
-    return any(kw in haystack for kw in EXCLUDE_KEYWORDS)
+    return bool(EXCLUDE_PATTERN.search(f"{title} {company} {summary}".lower()))
+
+
+def is_alternance(title: str, contract: str) -> bool:
+    return bool(ALTERNANCE_PATTERN.search(f"{title} {contract}".lower()))
 
 
 def is_idf(location: str) -> bool:
@@ -59,7 +63,7 @@ def is_idf(location: str) -> bool:
 
 def xp_matches_1_to_3(text: str) -> bool:
     t = text.lower()
-    if any(tag in t for tag in ("senior", "vp", "vice president", "director", "directeur", "head of", "expert 5a")):
+    if SENIOR_PATTERN.search(t):
         return False
     if re.search(r"\b([5-9]|1\d)\s*\+?\s*ans?\b", t):
         return False
@@ -187,13 +191,17 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
 
         if not (company and title and url):
             continue
+        alternance = is_alternance(title, contract)
+        if alternance:
+            contract = "alternance"
         if contract and contract not in ALLOWED_CONTRACTS:
             continue
         if location and not is_idf(location):
             continue
         if is_excluded(title, company, summary):
             continue
-        if not xp_matches_1_to_3(f"{title} {summary}"):
+        # L'expérience demandée ne s'applique pas aux offres en alternance.
+        if not alternance and not xp_matches_1_to_3(f"{title} {summary}"):
             continue
 
         h = make_hash(company, title, url)
@@ -205,7 +213,7 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
             "sector": sector,
             "company": company,
             "title": title,
-            "contract": contract.upper() if contract else "CDI/CDD",
+            "contract": "Alternance" if alternance else (contract.upper() if contract else "CDI/CDD"),
             "location": location or "Île-de-France",
             "score": score_job(title, summary),
             "url": url,
