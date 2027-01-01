@@ -167,5 +167,33 @@
         "partenariats"
       ]
     }
+  ],
+  "title_excluded": [
+    "informatique",
+    "si",
+    "sic",
+    "système d'information",
+    "systèmes d'information",
+    "cyber",
+    "cybersécurité",
+    "programmeur",
+    "applicatifs",
+    "data",
+    "crm",
+    "numérique et données",
+    "recherche clinique",
+    "pharmacien",
+    "médico social",
+    "sanitaire",
+    "paramedicaux",
+    "état civil",
+    "paie",
+    "renouvellement urbain",
+    "politique de la ville",
+    "cohésion sociale",
+    "stationnement",
+    "maison des femmes",
+    "guichet",
+    "animation territoriale"
   ]
 }

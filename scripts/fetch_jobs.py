@@ -174,6 +174,12 @@ def role_pattern() -> re.Pattern:
     return re.compile(r"\b(" + "|".join(parts) + r")\b")
 
 
+def is_off_profile(title: str) -> bool:
+    words = load_json(ROLES_FILE, {}).get("title_excluded", [])
+    pattern = "|".join(re.escape(simplify(w)) for w in words)
+    return bool(pattern) and bool(re.search(rf"\b({pattern})\b", simplify(title)))
+
+
 def parse_csp_rows(rows, roles: re.Pattern, today) -> list[dict[str, str]]:
     jobs: list[dict[str, str]] = []
     for row in rows:
@@ -305,7 +311,7 @@ def normalize_and_filter(raw_jobs: list[dict[str, str]], companies_index: dict[s
             continue
         if location and not is_idf(location):
             continue
-        if is_excluded(title, company, summary):
+        if is_excluded(title, company, summary) or is_off_profile(title):
             continue
         # L'expérience demandée ne s'applique pas aux offres en alternance.
         if not alternance and not xp_matches_1_to_3(f"{title} {summary}"):
