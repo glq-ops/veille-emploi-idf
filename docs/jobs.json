@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "failed_sources": [],
   "jobs": [
     {
@@ -121,17 +121,6 @@
       "location": "Paris (75)",
       "score": 20,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_17-00072939/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "bb5096d5dce5",
-      "sector": "Public",
-      "company": "Direction générale de l'administration pénitentiaire\nService national du renseignement pénitentiaire \nCellule interrégionale du renseignement pénitentiaire de Paris",
-      "title": "Analyste au sein de la SCTSR",
-      "contract": "CDD",
-      "location": "Val de Marne (94)",
-      "score": 20,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2453925/",
       "source": "Choisir le service public"
     },
     {
@@ -451,17 +440,6 @@
       "location": "Yvelines (78)",
       "score": 0,
       "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O078261118000532/",
-      "source": "Choisir le service public"
-    },
-    {
-      "id": "f3953fee71a3",
-      "sector": "Public",
-      "company": "Communes",
-      "title": "Chargé de la commande publique (h/f) - Ablon-sur-Seine",
-      "contract": "Non précisé",
-      "location": "Val de Marne (94)",
-      "score": 0,
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O094261119001309/",
       "source": "Choisir le service public"
     },
     {
